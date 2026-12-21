@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>論文圖表要用 TikZ？請 AI 幫你產生程式碼｜AI 用法大全</title>
+<meta name="description" content="論文圖表要用 TikZ？請 AI 幫你產生程式碼。適合用 LaTeX 寫論文的研究生和研究人員。附步驟、可複製提示詞和原始出處（Hacker News）。">
+<link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/tikz-figures-for-papers/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI 用法大全"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="論文圖表要用 TikZ？請 AI 幫你產生程式碼｜AI 用法大全"><meta property="og:description" content="論文圖表要用 TikZ？請 AI 幫你產生程式碼。適合用 LaTeX 寫論文的研究生和研究人員。附步驟、可複製提示詞和原始出處（Hacker News）。">
+<meta property="og:url" content="https://tungchinlee.github.io/ai-usecases-tw/u/tikz-figures-for-papers/"><meta property="og:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/tikz-figures-for-papers.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/tikz-figures-for-papers.png">
+<link rel="alternate" type="application/rss+xml" title="AI 用法大全" href="https://tungchinlee.github.io/ai-usecases-tw/feed.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "論文圖表要用 TikZ？請 AI 幫你產生程式碼", "description": "一位 Hacker News 使用者說他用 AI 為科學論文的圖產生 TikZ 繪圖程式碼，也用它產生需要的 shell 指令。他總結：不是某個大任務被自動化，而是很多瑣碎小事。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://news.ycombinator.com/item?id=50903175", "tool": [{"@type": "HowToTool", "name": "任一 AI 聊天工具"}], "step": [{"@type": "HowToStep", "position": 1, "text": "把圖要呈現的資料或結構用文字描述清楚，或附上手繪草圖。"}, {"@type": "HowToStep", "position": 2, "text": "請 AI 產生可直接編譯的 TikZ 程式碼。"}, {"@type": "HowToStep", "position": 3, "text": "編譯後看結果，用具體描述請它調整（例如「箭頭改虛線」）。"}, {"@type": "HowToStep", "position": 4, "text": "確認圖中數值和你的資料一致。"}]}</script>
+</head><body>
+<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
+
+<div class="wrap">
+<main>
+<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/learning/">學習</a></p>
+<article class="case-page">
+<h1>論文圖表要用 TikZ？請 AI 幫你產生程式碼</h1>
+<dl class="facts"><dt>適合誰</dt><dd>用 LaTeX 寫論文的研究生和研究人員</dd><dt>用到的工具</dt><dd>任一 AI 聊天工具</dd><dt>分類</dt><dd><a href="../../c/learning/">學習</a></dd></dl>
+<h2>原文在說什麼</h2>
+<p>一位 Hacker News 使用者說他用 AI 為科學論文的圖產生 TikZ 繪圖程式碼，也用它產生需要的 shell 指令。他總結：不是某個大任務被自動化，而是很多瑣碎小事。</p>
+<h2>怎麼做（本站整理）</h2>
+<ol class="steps"><li>把圖要呈現的資料或結構用文字描述清楚，或附上手繪草圖。</li><li>請 AI 產生可直接編譯的 TikZ 程式碼。</li><li>編譯後看結果，用具體描述請它調整（例如「箭頭改虛線」）。</li><li>確認圖中數值和你的資料一致。</li></ol>
+<h2>可複製的提示詞</h2>
+<p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
+<div class="prompt"><pre id="prompt">幫我寫可直接編譯的 TikZ 程式碼（含 \documentclass{standalone}）：畫一個流程圖，節點依序是［A］→［B］→［C］，B 另外有一條虛線箭頭回到 A，標籤為「失敗重試」。字型用預設，節點用圓角矩形，整體寬度不超過 8cm。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
+<h2>原始出處</h2>
+<div class="source"><p><a class="src" href="https://news.ycombinator.com/item?id=50903175" rel="noopener" target="_blank">Ask HN: What have you done with it?（留言）</a></p>
+<p class="meta">作者：geremiiah · 來源：Hacker News · 發表日期：2026-12-15</p>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+</article>
+<h2>同分類的其他用法</h2>
+<ul class="cases"><li class="case" data-text="80 歲、不會寫程式，在 ipad 上跟 claude 對話做出一個網站 沒有程式背景、想把自己的想法做成網站的人 claude 學習"><a href="../wisdom-table-built-on-ipad/"><span class="tag">學習</span><strong>80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站</strong><span class="meta">Claude · Hacker News 2026-12-16</span></a></li><li class="case" data-text="用 chatgpt skydive 讓 ai 在你的螢幕上圈出下一步要點哪裡 學新軟體、常找不到功能在哪的人 chatgpt 學習"><a href="../skydive-teach-me-software/"><span class="tag">學習</span><strong>用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡</strong><span class="meta">ChatGPT · openai.com 2026-12-14</span></a></li><li class="case" data-text="寫小說時讓 ai 只幫你整理角色和伏筆，一個字都不替你寫 寫小說、長篇作品，怕寫作能力退化的人 foolscap 學習"><a href="../foolscap-writing-app-never-writes/"><span class="tag">學習</span><strong>寫小說時讓 AI 只幫你整理角色和伏筆，一個字都不替你寫</strong><span class="meta">Foolscap · Hacker News 2026-11-19</span></a></li><li class="case" data-text="用 claude 幫剛搬到國外的家人做一個好玩的語言學習 app 想幫家人、小孩做客製化學習工具的人 claude 學習"><a href="../build-language-learning-app-for-family/"><span class="tag">學習</span><strong>用 Claude 幫剛搬到國外的家人做一個好玩的語言學習 App</strong><span class="meta">Claude · Hacker News 2026-11-08</span></a></li><li class="case" data-text="看不懂合約或法律文件時，請 ai 先說明這類條款的常見寫法 要簽約、讀條款，但不是法律背景的人 claude 學習"><a href="../understand-complex-legal-document/"><span class="tag">學習</span><strong>看不懂合約或法律文件時，請 AI 先說明這類條款的常見寫法</strong><span class="meta">Claude · ben.stolovitz.com 2026-10-31</span></a></li><li class="case" data-text="準備證照考試：請 claude 出題考你，而不是讓它講課 準備證照、執照、檢定考試的人 claude 學習"><a href="../claude-exam-quiz-practice/"><span class="tag">學習</span><strong>準備證照考試：請 Claude 出題考你，而不是讓它講課</strong><span class="meta">Claude · ben.stolovitz.com 2026-10-31</span></a></li></ul>
+<!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
+</main>
+<aside class="side">
+<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
+<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
+</aside>
+</div>
+<footer class="foot">
+<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
+<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
+<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
+</footer>
+<script src="../../site.js" defer></script>
+</body></html>

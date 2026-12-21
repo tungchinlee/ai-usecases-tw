@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼｜AI 用法大全</title>
+<meta name="description" content="讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼。適合常做影片字幕、受不了錯字和難看斷行的人。附步驟、可複製提示詞和原始出處（Hacker News）。">
+<link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/overtone-multi-model-captions/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI 用法大全"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼｜AI 用法大全"><meta property="og:description" content="讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼。適合常做影片字幕、受不了錯字和難看斷行的人。附步驟、可複製提示詞和原始出處（Hacker News）。">
+<meta property="og:url" content="https://tungchinlee.github.io/ai-usecases-tw/u/overtone-multi-model-captions/"><meta property="og:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/overtone-multi-model-captions.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/overtone-multi-model-captions.png">
+<link rel="alternate" type="application/rss+xml" title="AI 用法大全" href="https://tungchinlee.github.io/ai-usecases-tw/feed.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼", "description": "Overtone 的作者說字幕要人工修兩次：聽錯的字和排版（例如一行結尾停在虛詞）。他們用三個語音轉文字模型一起聽，結果不一致時把小片段再送一次，最後讓 LLM 依上下文判斷到底說了什麼；作者說在許多測試檔上錯字率比單一模型低，代價是成本較高。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://news.ycombinator.com/item?id=50293115", "tool": [{"@type": "HowToTool", "name": "Overtone"}, {"@type": "HowToTool", "name": "gpt-transcribe"}, {"@type": "HowToTool", "name": "ElevenLabs Scribe"}], "step": [{"@type": "HowToStep", "position": 1, "text": "照 GitHub README 安裝並設定你有的語音辨識服務。"}, {"@type": "HowToStep", "position": 2, "text": "提供一段背景說明（品牌名、人名、專有名詞），讓 LLM 判斷時參考。"}, {"@type": "HowToStep", "position": 3, "text": "依投放平台選畫面比例，讓工具處理斷行。"}, {"@type": "HowToStep", "position": 4, "text": "發佈前快速看過專有名詞是否正確。"}]}</script>
+</head><body>
+<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
+
+<div class="wrap">
+<main>
+<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/marketing/">行銷</a></p>
+<article class="case-page">
+<h1>讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼</h1>
+<dl class="facts"><dt>適合誰</dt><dd>常做影片字幕、受不了錯字和難看斷行的人</dd><dt>用到的工具</dt><dd>Overtone、gpt-transcribe、ElevenLabs Scribe</dd><dt>分類</dt><dd><a href="../../c/marketing/">行銷</a></dd></dl>
+<h2>原文在說什麼</h2>
+<p>Overtone 的作者說字幕要人工修兩次：聽錯的字和排版（例如一行結尾停在虛詞）。他們用三個語音轉文字模型一起聽，結果不一致時把小片段再送一次，最後讓 LLM 依上下文判斷到底說了什麼；作者說在許多測試檔上錯字率比單一模型低，代價是成本較高。</p>
+<h2>怎麼做（本站整理）</h2>
+<ol class="steps"><li>照 GitHub README 安裝並設定你有的語音辨識服務。</li><li>提供一段背景說明（品牌名、人名、專有名詞），讓 LLM 判斷時參考。</li><li>依投放平台選畫面比例，讓工具處理斷行。</li><li>發佈前快速看過專有名詞是否正確。</li></ol>
+<h2>可複製的提示詞</h2>
+<p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
+<div class="prompt"><pre id="prompt">以下是同一段影片的兩份逐字稿，有出入的地方用［ ］標出：
+［貼上］
+影片背景：［品牌、人名、專有名詞］。請判斷每個出入處最可能的正確文字並說明理由，再把全文切成字幕，每行不超過 16 字，不要讓一行結尾停在「的、了、和」這類字。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
+<h2>原始出處</h2>
+<div class="source"><p><a class="src" href="https://news.ycombinator.com/item?id=50293115" rel="noopener" target="_blank">Show HN: Overtone – Transcribe, correct and cut captions for any screen shape</a></p>
+<p class="meta">作者：Ruud（Lont） · 來源：Hacker News · 發表日期：2026-10-29</p>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+</article>
+<h2>同分類的其他用法</h2>
+<ul class="cases"><li class="case" data-text="業務主管用 claude 連 salesforce，一句話看出哪些案子可能延遲 用 salesforce 的業務主管和業務人員 claude、salesforce 行銷"><a href="../salesforce-pipeline-review-dashboard/"><span class="tag">行銷</span><strong>業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲</strong><span class="meta">Claude、Salesforce · claude.com 2026-12-15</span></a></li><li class="case" data-text="業務會後把筆記交給 claude，一次產出追蹤信和 crm 更新草稿 每天跑客戶會議、懶得更新 crm 的業務 claude、salesforce 行銷"><a href="../salesforce-meeting-followup-drafts/"><span class="tag">行銷</span><strong>業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿</strong><span class="meta">Claude、Salesforce · claude.com 2026-12-15</span></a></li><li class="case" data-text="產品一改版就要重錄 demo？用一句話讓 ai 自動重錄 要常更新產品 demo 影片、gif 的 saas 團隊 tabretake、claude code、codex 行銷"><a href="../tabretake-rerecord-product-demo/"><span class="tag">行銷</span><strong>產品一改版就要重錄 demo？用一句話讓 AI 自動重錄</strong><span class="meta">TabRetake、Claude Code、Codex · Hacker News 2026-12-14</span></a></li><li class="case" data-text="一句提示詞，用程式碼模板做出 1080p 解說動畫影片 要做產品介紹、教學解說影片的行銷和創作者 claude code、codex、three.js 行銷"><a href="../explainer-video-from-code-templates/"><span class="tag">行銷</span><strong>一句提示詞，用程式碼模板做出 1080p 解說動畫影片</strong><span class="meta">Claude Code、Codex、Three.js · GitHub 2026-12-06</span></a></li><li class="case" data-text="對著鏡頭一鏡到底講完，剪輯全交給 ai agent 要定期產出教學或宣傳影片、討厭剪片的人 gemini、google antigravity 行銷"><a href="../one-take-video-agent-editing/"><span class="tag">行銷</span><strong>對著鏡頭一鏡到底講完，剪輯全交給 AI agent</strong><span class="meta">Gemini、Google Antigravity · DEV Community 2026-12-03</span></a></li><li class="case" data-text="中文文章翻成英文發佈時，連截圖裡的中文也讓 gemini 重畫 用中文寫作、想同時經營英文讀者的部落客和技術作者 gemini、claude code、google antigravity 行銷"><a href="../translate-blog-and-redraw-screenshots/"><span class="tag">行銷</span><strong>中文文章翻成英文發佈時，連截圖裡的中文也讓 Gemini 重畫</strong><span class="meta">Gemini、Claude Code、Google Antigravity · DEV Community 2026-11-27</span></a></li></ul>
+<!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
+</main>
+<aside class="side">
+<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
+<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
+</aside>
+</div>
+<footer class="foot">
+<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
+<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
+<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
+</footer>
+<script src="../../site.js" defer></script>
+</body></html>

@@ -1,0 +1,95 @@
+# AI 用法大全
+
+> 別人真的在用的 AI 用法：一個案例一頁，附步驟、可複製提示詞和原始出處。 內容由 AI 協助整理，附原始出處。
+
+每頁一個 AI 用法：適合誰、用什麼工具、步驟、範例提示詞，以及原始出處連結。
+
+## 工作效率
+- [用 Claude Quick write 在任何 App 裡用講的打字、順便整理語句](https://tungchinlee.github.io/ai-usecases-tw/u/claude-quick-write-dictation/): 出處 https://claude.com/resources/articles/talk-instead-of-type
+- [用 Claude 把問卷開放式回答分主題，做成可瀏覽的整理頁](https://tungchinlee.github.io/ai-usecases-tw/u/claude-survey-free-text-explorer/): 出處 https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts
+- [用 Claude Artifacts 做一頁會自己更新的團隊專案追蹤表](https://tungchinlee.github.io/ai-usecases-tw/u/claude-artifacts-project-tracker/): 出處 https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts
+- [讓 Claude 幫你規劃 300GB 雜亂資料夾的整理方式](https://tungchinlee.github.io/ai-usecases-tw/u/reorganize-messy-folder/): 出處 https://news.ycombinator.com/item?id=50910042
+- [新同事入職的一堆權限申請，交給 Claude 用 skill 一次跑完](https://tungchinlee.github.io/ai-usecases-tw/u/onboarding-access-requests-skill/): 出處 https://news.ycombinator.com/item?id=50836451
+- [把多個 Gmail 收進同一個信箱，讓 Claude 摘要、加標籤、起草回信](https://tungchinlee.github.io/ai-usecases-tw/u/minimail-gmail-claude-triage/): 出處 https://news.ycombinator.com/item?id=50807502
+- [讓自建 AI 助理每天幫你挑 5 個最適合的職缺、準備履歷](https://tungchinlee.github.io/ai-usecases-tw/u/catbot-daily-job-shortlist/): 出處 https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1
+- [用 Yogurt 在自己電腦上轉錄和摘要會議，不讓 AI 機器人進會議室](https://tungchinlee.github.io/ai-usecases-tw/u/yogurt-local-meeting-notes/): 出處 https://news.ycombinator.com/item?id=50454625
+- [用編號資料夾和 Markdown 筆記，當你跟 Claude 共用的記憶](https://tungchinlee.github.io/ai-usecases-tw/u/johnny-decimal-ai-memory/): 出處 https://news.ycombinator.com/item?id=50420735
+- [用一個 skill 每天從 email、Slack 收集任務，自動排成當日看板](https://tungchinlee.github.io/ai-usecases-tw/u/daily-task-board-skill/): 出處 https://news.ycombinator.com/item?id=50420702
+- [用 Obsidian 待辦清單管 AI 工作紀錄，並要求它回答簡短](https://tungchinlee.github.io/ai-usecases-tw/u/obsidian-gtd-short-answers/): 出處 https://news.ycombinator.com/item?id=50380005
+- [休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單](https://tungchinlee.github.io/ai-usecases-tw/u/slack-week-catchup-todo/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
+- [用 Hob 在自己電腦上跑開源模型，處理檔案不必上傳雲端](https://tungchinlee.github.io/ai-usecases-tw/u/hob-on-device-file-assistant/): 出處 https://news.ycombinator.com/item?id=50246238
+
+## 寫程式
+- [精簡 CLAUDE.md：刪掉過時指令，每條規則都寫原因](https://tungchinlee.github.io/ai-usecases-tw/u/prune-claude-md-explain-rules/): 出處 https://claude.dev/blog/rethinking-claude-code-best-practices/
+- [讓文件 agent 從程式碼改動寫文件，再拿程式碼核對自己的草稿](https://tungchinlee.github.io/ai-usecases-tw/u/documenter-agent-from-diff/): 出處 https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm
+- [先讓 AI 寫驗收測試、你審過，再讓它寫程式](https://tungchinlee.github.io/ai-usecases-tw/u/acceptance-tests-before-code/): 出處 https://claude.dev/blog/rethinking-claude-code-best-practices/
+- [讓 QA agent 不只跑測試，也檢查測試本身值不值得信](https://tungchinlee.github.io/ai-usecases-tw/u/qa-agent-checks-the-tests/): 出處 https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f
+- [大份 log 交給本機模型讀，Claude 只負責判斷，省下用量](https://tungchinlee.github.io/ai-usecases-tw/u/local-models-heavy-lifting-claude-thinks/): 出處 https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h
+- [讓 Claude Code 連上樹莓派，但不要把密碼貼進對話](https://tungchinlee.github.io/ai-usecases-tw/u/agent-ssh-raspberry-pi-no-password/): 出處 https://dev.to/playfulprogramming/connect-claude-code-or-codex-to-a-raspberry-pi-without-sharing-your-password-29m4
+- [讓 coding agent 幫你啟動 AWS 註冊，直接開始部署](https://tungchinlee.github.io/ai-usecases-tw/u/coding-agent-creates-aws-account/): 出處 https://dev.to/aws/i-let-claude-code-create-my-aws-account-12gb
+- [錄一段邊操作邊講解的螢幕影片，讓 AI agent 看懂 bug](https://tungchinlee.github.io/ai-usecases-tw/u/clipy-screen-recording-for-agents/): 出處 https://github.com/clipy-recorder/clipy
+- [用 20 個 AI 測試員在 20 支不同手機上同時測你的 App](https://tungchinlee.github.io/ai-usecases-tw/u/mobile-agent-testers-20-phones/): 出處 https://github.com/pierridotite/mobile-agent-testers
+- [替 Claude Code 寫一個 verify skill，讓它交差前自己把 App 跑一遍](https://tungchinlee.github.io/ai-usecases-tw/u/claude-code-verify-skill/): 出處 https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
+- [用 Gemini Decisions API 做快速選擇題：分流、檢查、挑工具](https://tungchinlee.github.io/ai-usecases-tw/u/gemini-decisions-api-routing/): 出處 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+- [只有一台 4GB Chromebook，也能用 Claude 和 GitHub 從零做出 App](https://tungchinlee.github.io/ai-usecases-tw/u/chromebook-claude-github-build-kit/): 出處 https://dev.to/earlgreyhot1701d/a-small-laptop-is-a-full-build-kit-bootstrapping-with-a-chromebook-claude-and-github-4j16
+- [對話快滿時說一句「準備交接」，新 session 無縫接續](https://tungchinlee.github.io/ai-usecases-tw/u/session-handoff-prompt/): 出處 https://news.ycombinator.com/item?id=50429094
+- [agent 寫完一大段程式，讓 Claude 出題考你看懂了沒](https://tungchinlee.github.io/ai-usecases-tw/u/ai-quiz-me-on-code-changes/): 出處 https://ben.stolovitz.com/posts/how-use-ai-oct-2026/
+- [用 unslop skill 把「一看就是 AI 做的」介面改成有設計感](https://tungchinlee.github.io/ai-usecases-tw/u/unslop-ai-looking-ui/): 出處 https://github.com/heydamir/unslop
+- [用 Floorplan 讓 AI 把程式碼庫畫成白話的互動地圖](https://tungchinlee.github.io/ai-usecases-tw/u/floorplan-codebase-map/): 出處 https://github.com/haydenschmitty/floorplan
+- [讓三家不同公司的模型一起審程式碼，直到意見一致](https://tungchinlee.github.io/ai-usecases-tw/u/multi-model-council-review/): 出處 https://github.com/t3dotgg/tstack
+- [AI 額度用完時，帶著完整脈絡把任務交給另一個 AI](https://tungchinlee.github.io/ai-usecases-tw/u/switch-ai-when-usage-limit-hits/): 出處 https://dev.to/wst2002rk/how-i-switch-between-ai-coding-tools-mid-task-without-losing-context-codex-claude-code-gemini-37kf
+
+## 行銷
+- [業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-pipeline-review-dashboard/): 出處 https://claude.com/resources/articles/salesforce-in-claude
+- [業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-meeting-followup-drafts/): 出處 https://claude.com/resources/articles/salesforce-in-claude
+- [產品一改版就要重錄 demo？用一句話讓 AI 自動重錄](https://tungchinlee.github.io/ai-usecases-tw/u/tabretake-rerecord-product-demo/): 出處 https://news.ycombinator.com/item?id=50890206
+- [一句提示詞，用程式碼模板做出 1080p 解說動畫影片](https://tungchinlee.github.io/ai-usecases-tw/u/explainer-video-from-code-templates/): 出處 https://github.com/doorlessai/explainer-video
+- [對著鏡頭一鏡到底講完，剪輯全交給 AI agent](https://tungchinlee.github.io/ai-usecases-tw/u/one-take-video-agent-editing/): 出處 https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85
+- [中文文章翻成英文發佈時，連截圖裡的中文也讓 Gemini 重畫](https://tungchinlee.github.io/ai-usecases-tw/u/translate-blog-and-redraw-screenshots/): 出處 https://dev.to/gde/gemini-in-action-devto-text-image-translator-redrawing-chinese-screenshots-with-nano-banana-423e
+- [讓 AI agent 寫分鏡、你在網頁上審，再自動做出短直式影片](https://tungchinlee.github.io/ai-usecases-tw/u/contentskills-short-vertical-videos/): 出處 https://github.com/blotato/contentskills
+- [讓多個語音辨識模型互相校對，再由 LLM 判斷字幕該寫什麼](https://tungchinlee.github.io/ai-usecases-tw/u/overtone-multi-model-captions/): 出處 https://news.ycombinator.com/item?id=50293115
+- [讓品牌被 ChatGPT、Gemini 推薦：30 天 AI 搜尋優化檢查清單](https://tungchinlee.github.io/ai-usecases-tw/u/geo-get-recommended-by-ai-search/): 出處 https://dev.to/abhishekjaiswal_4896/seo-is-changing-how-to-get-your-brand-recommended-by-chatgpt-gemini-google-ai-311b
+
+## 學習
+- [80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站](https://tungchinlee.github.io/ai-usecases-tw/u/wisdom-table-built-on-ipad/): 出處 https://news.ycombinator.com/item?id=50927560
+- [論文圖表要用 TikZ？請 AI 幫你產生程式碼](https://tungchinlee.github.io/ai-usecases-tw/u/tikz-figures-for-papers/): 出處 https://news.ycombinator.com/item?id=50903175
+- [用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡](https://tungchinlee.github.io/ai-usecases-tw/u/skydive-teach-me-software/): 出處 https://openai.com/index/meet-skydive/
+- [寫小說時讓 AI 只幫你整理角色和伏筆，一個字都不替你寫](https://tungchinlee.github.io/ai-usecases-tw/u/foolscap-writing-app-never-writes/): 出處 https://news.ycombinator.com/item?id=50559749
+- [用 Claude 幫剛搬到國外的家人做一個好玩的語言學習 App](https://tungchinlee.github.io/ai-usecases-tw/u/build-language-learning-app-for-family/): 出處 https://news.ycombinator.com/item?id=50411184
+- [看不懂合約或法律文件時，請 AI 先說明這類條款的常見寫法](https://tungchinlee.github.io/ai-usecases-tw/u/understand-complex-legal-document/): 出處 https://ben.stolovitz.com/posts/how-use-ai-oct-2026/
+- [準備證照考試：請 Claude 出題考你，而不是讓它講課](https://tungchinlee.github.io/ai-usecases-tw/u/claude-exam-quiz-practice/): 出處 https://ben.stolovitz.com/posts/how-use-ai-oct-2026/
+- [寫研究論文初稿：用整理自得獎論文寫法的 AI skill](https://tungchinlee.github.io/ai-usecases-tw/u/best-paper-writing-skill/): 出處 https://github.com/gulucaptain/Best-Paper-Writing-Skill
+- [用 Gemini 在 Google 文件裡以「建議模式」批改，不直接改你的稿](https://tungchinlee.github.io/ai-usecases-tw/u/documentor-gemini-google-docs-suggestions/): 出處 https://dev.to/gde/building-a-multimodal-suggestion-based-ai-writing-coach-with-gemini-and-google-docs-ea4
+- [唱歌老是走音？請 Claude Code 寫程式聽你唱、標出哪裡不準](https://tungchinlee.github.io/ai-usecases-tw/u/onkey-singing-pitch-trainer/): 出處 https://news.ycombinator.com/item?id=50195488
+
+## 生活
+- [開手機鏡頭讓 ChatGPT 看著你修洗碗機、換輪胎](https://tungchinlee.github.io/ai-usecases-tw/u/chatgpt-live-video-home-repair/): 出處 https://openai.com/index/introducing-gpt-live-1-2/
+- [出國溝通：讓 Claude 在一支手機上當兩個人的即時口譯](https://tungchinlee.github.io/ai-usecases-tw/u/claude-live-translation-two-people/): 出處 https://claude.com/resources/articles/talk-instead-of-type
+- [把長輩留下的族譜資料，變成看得懂的祖先生活故事](https://tungchinlee.github.io/ai-usecases-tw/u/genealogy-records-to-life-stories/): 出處 https://news.ycombinator.com/item?id=50903455
+- [國外食譜的杯、湯匙、盎司，請 AI 一次換算成公克](https://tungchinlee.github.io/ai-usecases-tw/u/convert-recipes-to-grams/): 出處 https://news.ycombinator.com/item?id=50903175
+- [派對歌單加冷知識：AI 選歌、查證，還做成電視播放器](https://tungchinlee.github.io/ai-usecases-tw/u/christmas-party-playlist-with-trivia/): 出處 https://news.ycombinator.com/item?id=50908627
+- [Android 電視又慢又多廣告？讓 Claude Code 透過 Wi-Fi 幫你精簡](https://tungchinlee.github.io/ai-usecases-tw/u/android-tv-debloat-claude-code/): 出處 https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8
+- [Home Assistant 每天拍照，讓 AI 判斷泳池蓋有沒有蓋上](https://tungchinlee.github.io/ai-usecases-tw/u/home-assistant-photo-check/): 出處 https://news.ycombinator.com/item?id=50373734
+- [買東西前用 Claude 做功課，但對推薦保持懷疑](https://tungchinlee.github.io/ai-usecases-tw/u/product-research-with-skepticism/): 出處 https://ben.stolovitz.com/posts/how-use-ai-oct-2026/
+- [看醫生前，請 AI 幫你做一份每日症狀紀錄表](https://tungchinlee.github.io/ai-usecases-tw/u/symptom-log-for-doctor-visit/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
+- [全家出遊行程：先把限制條件全部告訴 Claude 再排](https://tungchinlee.github.io/ai-usecases-tw/u/family-trip-planning-with-constraints/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
+- [社團演出要寫節目單和開場致詞？讓 Claude 起草你再修](https://tungchinlee.github.io/ai-usecases-tw/u/concert-program-and-short-speech/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
+- [家裡有怪味找不到原因？先叫 AI 問你問題](https://tungchinlee.github.io/ai-usecases-tw/u/ask-me-questions-first-home-problem/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
+
+## 創業副業
+- [超市用 AI 電話機器人接夜間來電和預購訂單](https://tungchinlee.github.io/ai-usecases-tw/u/supermarket-ai-phone-bot/): 出處 https://news.ycombinator.com/item?id=50911579
+- [獨立開發者用 AI 準備第三方資安稽核，3 週完成原本要 2～3 個月的工作](https://tungchinlee.github.io/ai-usecases-tw/u/indie-dev-security-audit-with-ai/): 出處 https://news.ycombinator.com/item?id=50903721
+- [顧問用 AI 直接「問」PDF 和試算表，先確認數字撐不撐得住論點](https://tungchinlee.github.io/ai-usecases-tw/u/consulting-talk-to-files/): 出處 https://news.ycombinator.com/item?id=50836237
+- [產品規劃不再散落 Markdown：讓 coding agent 跟你一起維護路線圖](https://tungchinlee.github.io/ai-usecases-tw/u/frostbyte-product-plan-with-agent/): 出處 https://news.ycombinator.com/item?id=50802246
+- [一人公司的客戶管理：用存在 git 裡的 Markdown CRM，讓 AI 直接讀寫](https://tungchinlee.github.io/ai-usecases-tw/u/hermit-crm-solopreneur-markdown/): 出處 https://news.ycombinator.com/item?id=50609708
+- [健身房的 AI 預約助理：AI 負責聽懂，系統負責決定](https://tungchinlee.github.io/ai-usecases-tw/u/gym-class-booking-agent-design/): 出處 https://dev.to/bcncodeschool/how-to-build-an-ai-membership-and-class-booking-agent-for-a-gym-4mnb
+- [新創創辦人用排程 agent 做每日註冊分析和開發信](https://tungchinlee.github.io/ai-usecases-tw/u/founder-scheduled-agents/): 出處 https://news.ycombinator.com/item?id=50378890
+
+## 自動化 agent
+- [長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰](https://tungchinlee.github.io/ai-usecases-tw/u/claude-code-cloud-long-sessions/): 出處 https://claude.dev/blog/rethinking-claude-code-best-practices/
+- [用講的讓 ChatGPT Skydive 直接操作你的電腦完成多步驟工作](https://tungchinlee.github.io/ai-usecases-tw/u/skydive-computer-use-desktop/): 出處 https://openai.com/index/meet-skydive/
+- [從一個 Claude Code 對話，長成晚上自動開工的 agent 團隊](https://tungchinlee.github.io/ai-usecases-tw/u/overnight-agent-team-game-dev/): 出處 https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html
+- [Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表](https://tungchinlee.github.io/ai-usecases-tw/u/google-workspace-mcp-apps-script/): 出處 https://dev.to/gde/harnessing-google-workspace-mcp-servers-with-google-apps-script-4ikl
+- [用 Telegram 遠端指揮 Claude Code，再加一組排程定時盯著](https://tungchinlee.github.io/ai-usecases-tw/u/telegram-claude-code-with-crons/): 出處 https://news.ycombinator.com/item?id=50374746
+- [一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知](https://tungchinlee.github.io/ai-usecases-tw/u/one-off-automation-calendar-sync/): 出處 https://news.ycombinator.com/item?id=50373770
+- [每天定時讓 Claude 處理 email 和 LinkedIn 訊息](https://tungchinlee.github.io/ai-usecases-tw/u/daily-cron-reply-drafts/): 出處 https://news.ycombinator.com/item?id=50375609

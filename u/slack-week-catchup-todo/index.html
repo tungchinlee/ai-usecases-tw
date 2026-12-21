@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單｜AI 用法大全</title>
+<meta name="description" content="休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單。適合休假或出差回來、訊息爆量的上班族。附步驟、可複製提示詞和原始出處（DEV Community）。">
+<link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/slack-week-catchup-todo/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI 用法大全"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單｜AI 用法大全"><meta property="og:description" content="休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單。適合休假或出差回來、訊息爆量的上班族。附步驟、可複製提示詞和原始出處（DEV Community）。">
+<meta property="og:url" content="https://tungchinlee.github.io/ai-usecases-tw/u/slack-week-catchup-todo/"><meta property="og:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/slack-week-catchup-todo.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://tungchinlee.github.io/ai-usecases-tw/img/og/slack-week-catchup-todo.png">
+<link rel="alternate" type="application/rss+xml" title="AI 用法大全" href="https://tungchinlee.github.io/ai-usecases-tw/feed.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單", "description": "工程師 Christine Seeman 回頭檢視自己十週的非寫程式 Claude 對話。其中一例是用 Claude 消化一週的 Slack 訊息並起草回覆；她發現先請 Claude 確認做法再動手，得到的是一份待辦清單，而不是逐頻道的流水帳摘要。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://dev.to/cseeman/ai-for-everything-besides-coding-4hen", "tool": [{"@type": "HowToTool", "name": "Claude"}], "step": [{"@type": "HowToStep", "position": 1, "text": "把需要追的頻道或私訊內容匯出或複製出來（注意公司資料政策）。"}, {"@type": "HowToStep", "position": 2, "text": "先告訴 Claude 你要的成果是「我要回誰、要做什麼」，並請它先說明打算怎麼整理。"}, {"@type": "HowToStep", "position": 3, "text": "確認做法後再讓它產出待辦清單和回覆草稿。"}, {"@type": "HowToStep", "position": 4, "text": "自己逐一確認後再回覆。"}]}</script>
+</head><body>
+<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
+
+<div class="wrap">
+<main>
+<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/productivity/">工作效率</a></p>
+<article class="case-page">
+<h1>休假回來，讓 Claude 把一週的 Slack 訊息變成待辦清單</h1>
+<dl class="facts"><dt>適合誰</dt><dd>休假或出差回來、訊息爆量的上班族</dd><dt>用到的工具</dt><dd><a href="../../t/claude/">Claude</a></dd><dt>分類</dt><dd><a href="../../c/productivity/">工作效率</a></dd></dl>
+<h2>原文在說什麼</h2>
+<p>工程師 Christine Seeman 回頭檢視自己十週的非寫程式 Claude 對話。其中一例是用 Claude 消化一週的 Slack 訊息並起草回覆；她發現先請 Claude 確認做法再動手，得到的是一份待辦清單，而不是逐頻道的流水帳摘要。</p>
+<h2>怎麼做（本站整理）</h2>
+<ol class="steps"><li>把需要追的頻道或私訊內容匯出或複製出來（注意公司資料政策）。</li><li>先告訴 Claude 你要的成果是「我要回誰、要做什麼」，並請它先說明打算怎麼整理。</li><li>確認做法後再讓它產出待辦清單和回覆草稿。</li><li>自己逐一確認後再回覆。</li></ol>
+<h2>可複製的提示詞</h2>
+<p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
+<div class="prompt"><pre id="prompt">以下是我休假這週錯過的 Slack 訊息：
+［貼上內容］
+先不要摘要。請先用 3 句話告訴我你打算怎麼整理，等我確認。我要的最終成果是：需要我回覆的訊息（附回覆草稿）、需要我做的事（附期限）、只要知道就好的消息（一行一則）。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
+<h2>原始出處</h2>
+<div class="source"><p><a class="src" href="https://dev.to/cseeman/ai-for-everything-besides-coding-4hen" rel="noopener" target="_blank">AI for everything besides coding</a></p>
+<p class="meta">作者：Christine Seeman · 來源：DEV Community · 發表日期：2026-10-28</p>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+</article>
+<h2>同分類的其他用法</h2>
+<ul class="cases"><li class="case" data-text="用 claude quick write 在任何 app 裡用講的打字、順便整理語句 打字慢、常回訊息或寫信的上班族 claude 工作效率"><a href="../claude-quick-write-dictation/"><span class="tag">工作效率</span><strong>用 Claude Quick write 在任何 App 裡用講的打字、順便整理語句</strong><span class="meta">Claude · claude.com 2026-12-17</span></a></li><li class="case" data-text="用 claude 把問卷開放式回答分主題，做成可瀏覽的整理頁 做使用者研究、活動回饋、員工問卷的人 claude 工作效率"><a href="../claude-survey-free-text-explorer/"><span class="tag">工作效率</span><strong>用 Claude 把問卷開放式回答分主題，做成可瀏覽的整理頁</strong><span class="meta">Claude · claude.com 2026-12-16</span></a></li><li class="case" data-text="用 claude artifacts 做一頁會自己更新的團隊專案追蹤表 帶小團隊的 pm、工程主管、專案負責人 claude 工作效率"><a href="../claude-artifacts-project-tracker/"><span class="tag">工作效率</span><strong>用 Claude Artifacts 做一頁會自己更新的團隊專案追蹤表</strong><span class="meta">Claude · claude.com 2026-12-16</span></a></li><li class="case" data-text="讓 claude 幫你規劃 300gb 雜亂資料夾的整理方式 雲端硬碟或電腦資料夾亂成一團的人 claude 工作效率"><a href="../reorganize-messy-folder/"><span class="tag">工作效率</span><strong>讓 Claude 幫你規劃 300GB 雜亂資料夾的整理方式</strong><span class="meta">Claude · Hacker News 2026-12-15</span></a></li><li class="case" data-text="新同事入職的一堆權限申請，交給 claude 用 skill 一次跑完 要幫新人開權限的工程團隊、it 管理者 claude code 工作效率"><a href="../onboarding-access-requests-skill/"><span class="tag">工作效率</span><strong>新同事入職的一堆權限申請，交給 Claude 用 skill 一次跑完</strong><span class="meta">Claude Code · Hacker News 2026-12-10</span></a></li><li class="case" data-text="把多個 gmail 收進同一個信箱，讓 claude 摘要、加標籤、起草回信 同時管好幾個 gmail 帳號的人 claude code、gmail 工作效率"><a href="../minimail-gmail-claude-triage/"><span class="tag">工作效率</span><strong>把多個 Gmail 收進同一個信箱，讓 Claude 摘要、加標籤、起草回信</strong><span class="meta">Claude Code、Gmail · Hacker News 2026-12-08</span></a></li></ul>
+<!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
+</main>
+<aside class="side">
+<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
+<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
+</aside>
+</div>
+<footer class="foot">
+<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
+<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
+<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
+</footer>
+<script src="../../site.js" defer></script>
+</body></html>
