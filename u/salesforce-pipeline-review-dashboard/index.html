@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲｜AI 用法大全</title>
 <meta name="description" content="業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲。適合用 Salesforce 的業務主管和業務人員。附步驟、可複製提示詞和原始出處（claude.com）。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-pipeline-review-dashboard/">
@@ -12,39 +13,89 @@
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲", "description": "Anthropic 2026-12-15 說明 Salesforce 連接器的用法：Claude 可以做互動式儀表板，依階段顯示覆蓋率、可能延遲的案子和原因、可依客戶展開細節；業務可以修改結案日期或階段，主管可以起草預測說明。每一筆寫回 Salesforce 的變更都要業務本人核准。適用 Team 和 Enterprise 方案，需要管理員先啟用。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://claude.com/resources/articles/salesforce-in-claude", "tool": [{"@type": "HowToTool", "name": "Claude"}, {"@type": "HowToTool", "name": "Salesforce"}], "step": [{"@type": "HowToStep", "position": 1, "text": "請 Salesforce 管理員和 Claude 管理員先完成連接設定。"}, {"@type": "HowToStep", "position": 2, "text": "業務用自己的 Salesforce 帳號登入。"}, {"@type": "HowToStep", "position": 3, "text": "請 Claude 依階段整理你的案子，並標出可能延遲的及原因。"}, {"@type": "HowToStep", "position": 4, "text": "要更新案子資料時，逐筆確認 Claude 提出的變更再核准。"}]}</script>
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/marketing/">行銷</a></p>
-<article class="case-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/" aria-current="page">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../../c/marketing/">行銷</a></nav>
+<article class="article cat-marketing">
+<header class="art-head"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span>
 <h1>業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲</h1>
-<dl class="facts"><dt>適合誰</dt><dd>用 Salesforce 的業務主管和業務人員</dd><dt>用到的工具</dt><dd><a href="../../t/claude/">Claude</a>、<a href="../../t/salesforce/">Salesforce</a></dd><dt>分類</dt><dd><a href="../../c/marketing/">行銷</a></dd></dl>
-<h2>原文在說什麼</h2>
-<p>Anthropic 2026-12-15 說明 Salesforce 連接器的用法：Claude 可以做互動式儀表板，依階段顯示覆蓋率、可能延遲的案子和原因、可依客戶展開細節；業務可以修改結案日期或階段，主管可以起草預測說明。每一筆寫回 Salesforce 的變更都要業務本人核准。適用 Team 和 Enterprise 方案，需要管理員先啟用。</p>
-<h2>怎麼做（本站整理）</h2>
-<ol class="steps"><li>請 Salesforce 管理員和 Claude 管理員先完成連接設定。</li><li>業務用自己的 Salesforce 帳號登入。</li><li>請 Claude 依階段整理你的案子，並標出可能延遲的及原因。</li><li>要更新案子資料時，逐筆確認 Claude 提出的變更再核准。</li></ol>
-<h2>可複製的提示詞</h2>
+<dl class="facts"><div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>適合誰</dt><dd>用 Salesforce 的業務主管和業務人員</dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>上手時間</dt><dd>約 30 分鐘<small>（本站估計）</small></dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>用到的工具</dt><dd class="tools"><a class="tool" href="../../t/claude/"><i style="background:#d97757"></i>Claude</a><a class="tool" href="../../t/salesforce/"><i></i>Salesforce</a></dd></div></dl></header>
+<section aria-labelledby="summary"><h2 id="summary">原文在說什麼</h2><p class="lead">Anthropic 2026-12-15 說明 Salesforce 連接器的用法：Claude 可以做互動式儀表板，依階段顯示覆蓋率、可能延遲的案子和原因、可依客戶展開細節；業務可以修改結案日期或階段，主管可以起草預測說明。每一筆寫回 Salesforce 的變更都要業務本人核准。適用 Team 和 Enterprise 方案，需要管理員先啟用。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">怎麼做<small>本站整理</small></h2><ol class="steps"><li><span class="n" aria-hidden="true">1</span><p>請 Salesforce 管理員和 Claude 管理員先完成連接設定。</p></li><li><span class="n" aria-hidden="true">2</span><p>業務用自己的 Salesforce 帳號登入。</p></li><li><span class="n" aria-hidden="true">3</span><p>請 Claude 依階段整理你的案子，並標出可能延遲的及原因。</p></li><li><span class="n" aria-hidden="true">4</span><p>要更新案子資料時，逐筆確認 Claude 提出的變更再核准。</p></li></ol></section>
+<section aria-labelledby="prompt-h"><h2 id="prompt-h">可複製的提示詞</h2>
 <p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
-<div class="prompt"><pre id="prompt">整理我這一季的 pipeline：依階段顯示金額和案件數，標出可能延遲的案子並說明判斷依據（例如多久沒聯絡、結案日已過）。不要修改任何資料，只列出你建議的更新讓我逐筆確認。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
-<h2>原始出處</h2>
-<div class="source"><p><a class="src" href="https://claude.com/resources/articles/salesforce-in-claude" rel="noopener" target="_blank">Bringing Salesforce into Claude</a></p>
-<p class="meta">作者：Anthropic · 來源：claude.com · 發表日期：2026-12-15</p>
-<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+<div class="prompt"><div class="prompt-bar"><span>範例提示詞</span><button class="copy" type="button" data-copy="prompt"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div><pre id="prompt">整理我這一季的 pipeline：依階段顯示金額和案件數，標出可能延遲的案子並說明判斷依據（例如多久沒聯絡、結案日已過）。不要修改任何資料，只列出你建議的更新讓我逐筆確認。</pre></div></section>
+<section aria-labelledby="source"><h2 id="source">原始出處</h2>
+<div class="source-card"><span class="src-badge" aria-hidden="true">C</span><div>
+<p class="src-site">claude.com · 2026-12-15</p>
+<p><a class="src" href="https://claude.com/resources/articles/salesforce-in-claude" rel="noopener" target="_blank">Bringing Salesforce into Claude<svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+<p class="src-meta">作者：Anthropic</p></div></div>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></section>
 </article>
-<h2>同分類的其他用法</h2>
-<ul class="cases"><li class="case" data-text="業務會後把筆記交給 claude，一次產出追蹤信和 crm 更新草稿 每天跑客戶會議、懶得更新 crm 的業務 claude、salesforce 行銷"><a href="../salesforce-meeting-followup-drafts/"><span class="tag">行銷</span><strong>業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿</strong><span class="meta">Claude、Salesforce · claude.com 2026-12-15</span></a></li><li class="case" data-text="產品一改版就要重錄 demo？用一句話讓 ai 自動重錄 要常更新產品 demo 影片、gif 的 saas 團隊 tabretake、claude code、codex 行銷"><a href="../tabretake-rerecord-product-demo/"><span class="tag">行銷</span><strong>產品一改版就要重錄 demo？用一句話讓 AI 自動重錄</strong><span class="meta">TabRetake、Claude Code、Codex · Hacker News 2026-12-14</span></a></li><li class="case" data-text="一句提示詞，用程式碼模板做出 1080p 解說動畫影片 要做產品介紹、教學解說影片的行銷和創作者 claude code、codex、three.js 行銷"><a href="../explainer-video-from-code-templates/"><span class="tag">行銷</span><strong>一句提示詞，用程式碼模板做出 1080p 解說動畫影片</strong><span class="meta">Claude Code、Codex、Three.js · GitHub 2026-12-06</span></a></li><li class="case" data-text="對著鏡頭一鏡到底講完，剪輯全交給 ai agent 要定期產出教學或宣傳影片、討厭剪片的人 gemini、google antigravity 行銷"><a href="../one-take-video-agent-editing/"><span class="tag">行銷</span><strong>對著鏡頭一鏡到底講完，剪輯全交給 AI agent</strong><span class="meta">Gemini、Google Antigravity · DEV Community 2026-12-03</span></a></li><li class="case" data-text="中文文章翻成英文發佈時，連截圖裡的中文也讓 gemini 重畫 用中文寫作、想同時經營英文讀者的部落客和技術作者 gemini、claude code、google antigravity 行銷"><a href="../translate-blog-and-redraw-screenshots/"><span class="tag">行銷</span><strong>中文文章翻成英文發佈時，連截圖裡的中文也讓 Gemini 重畫</strong><span class="meta">Gemini、Claude Code、Google Antigravity · DEV Community 2026-11-27</span></a></li><li class="case" data-text="讓 ai agent 寫分鏡、你在網頁上審，再自動做出短直式影片 要大量產出 reels、shorts、tiktok 的小編和創作者 claude code、chatgpt、contentskills 行銷"><a href="../contentskills-short-vertical-videos/"><span class="tag">行銷</span><strong>讓 AI agent 寫分鏡、你在網頁上審，再自動做出短直式影片</strong><span class="meta">Claude Code、ChatGPT、ContentSkills · GitHub 2026-11-21</span></a></li></ul>
+<section class="related" aria-labelledby="related"><h2 id="related">同分類的其他用法</h2>
+<ul class="grid"><li class="card cat-marketing" data-cat="marketing" data-tools="claude salesforce" data-text="業務會後把筆記交給 claude，一次產出追蹤信和 crm 更新草稿 每天跑客戶會議、懶得更新 crm 的業務 claude salesforce 行銷 同一篇說明會前和會後的用法：會前 claude 整理進行中的商機、相關 slack 討論、未回覆的信件和過去通話留下的問題；會後把筆記或逐字稿變成追蹤信、slack 案件頻道摘要，以及商機欄位（下一步、階段、結案日）的更新草稿，供業務確認。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>約 30 分鐘</span></div>
+<h3><a class="stretch" href="../salesforce-meeting-followup-drafts/">業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>每天跑客戶會議、懶得更新 CRM 的業務</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude</span><span class="tool"><i></i>Salesforce</span></div>
+<div class="card-foot"><span class="src-chip">claude.com</span>
+<button class="quick-copy" type="button" data-copy="p-salesforce-meeting-followup-drafts" aria-label="複製「業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-salesforce-meeting-followup-drafts" hidden>以下是我跟［客戶］的會議筆記：［貼上］。
+請產出：1) 給客戶的追蹤信（繁體中文，5 句內，列出雙方的下一步和日期）2) 給內部頻道的 3 行摘要 3) CRM 建議更新：下一步、階段、預計結案日，每項說明依據。筆記沒提到的不要自己補。</pre>
+</li><li class="card cat-marketing" data-cat="marketing" data-tools="tabretake claude-code codex" data-text="產品一改版就要重錄 demo？用一句話讓 ai 自動重錄 要常更新產品 demo 影片、gif 的 saas 團隊 tabretake claude code codex 行銷 tabretake 作者每次網頁 app 更新都要花一個下午重錄 demo，於是用 playwright 和 ffmpeg 做了這個工具：改幾行 json，或對 codex、claude code 講一句話，就在真的瀏覽器裡重播並重錄，從同一條時間軸輸出 16:9 和 9:16 的 gif、mp4 和封面圖。本機執行、開源免費、不用註冊；目前只支援網頁 app。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../tabretake-rerecord-product-demo/">產品一改版就要重錄 demo？用一句話讓 AI 自動重錄</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要常更新產品 demo 影片、GIF 的 SaaS 團隊</p>
+<div class="tools"><span class="tool"><i></i>TabRetake</span><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i style="background:#10a37f"></i>Codex</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-tabretake-rerecord-product-demo" aria-label="複製「產品一改版就要重錄 demo？用一句話讓 AI 自動重錄」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-tabretake-rerecord-product-demo" hidden>我們的網頁 App 改版了：［描述介面變化］。請更新 demo 的 JSON 腳本，讓流程仍然是：登入 → 建立專案 → 匯出報表。每一步之間停 1.5 秒，然後重錄並輸出 16:9 和 9:16 兩個版本。</pre>
+</li><li class="card cat-marketing" data-cat="marketing" data-tools="claude-code codex three-js" data-text="一句提示詞，用程式碼模板做出 1080p 解說動畫影片 要做產品介紹、教學解說影片的行銷和創作者 claude code codex three.js 行銷 explainer video 是開源專案，提供 132 個用 three.js、webgl、canvas 寫成的固定模板（其中 100 多個參考知名 youtube 解說頻道風格，另有 32 個給 saas 發表、cli 示範和 shorts），讓 claude code、codex 等在本機算圖出含旁白、字幕、音效的 1080p mp4；readme 標榜不花 ai 影片生成費用。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../explainer-video-from-code-templates/">一句提示詞，用程式碼模板做出 1080p 解說動畫影片</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要做產品介紹、教學解說影片的行銷和創作者</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i style="background:#10a37f"></i>Codex</span><span class="tool"><i></i>Three.js</span></div>
+<div class="card-foot"><span class="src-chip">github.com</span>
+<button class="quick-copy" type="button" data-copy="p-explainer-video-from-code-templates" aria-label="複製「一句提示詞，用程式碼模板做出 1080p 解說動畫影片」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-explainer-video-from-code-templates" hidden>幫我寫一支 60 秒產品解說影片腳本：產品［名稱與功能］。結構：問題（10 秒）、解法（20 秒）、怎麼用（20 秒）、行動呼籲（10 秒）。每段附畫面建議，旁白用口語、短句。</pre>
+</li><li class="card cat-marketing" data-cat="marketing" data-tools="gemini google-antigravity" data-text="對著鏡頭一鏡到底講完，剪輯全交給 ai agent 要定期產出教學或宣傳影片、討厭剪片的人 gemini google antigravity 行銷 一位 google cloud 工程師分享他的影片流程：用腳架和桌上麥克風錄，講錯就停一下重講、不中斷錄影；之後在 antigravity 裡用 gemini neon 做同步、剪輯和動畫，在審片儀表板上用時間碼回饋，補錄只錄聲音放在動畫畫面後面，輸出多種格式。他說整個流程沒有手動剪時間軸。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../one-take-video-agent-editing/">對著鏡頭一鏡到底講完，剪輯全交給 AI agent</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要定期產出教學或宣傳影片、討厭剪片的人</p>
+<div class="tools"><span class="tool"><i style="background:#4285f4"></i>Gemini</span><span class="tool"><i style="background:#4285f4"></i>Google Antigravity</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-one-take-video-agent-editing" aria-label="複製「對著鏡頭一鏡到底講完，剪輯全交給 AI agent」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-one-take-video-agent-editing" hidden>這是我一鏡到底錄影的逐字稿（含時間碼）：［貼上］。我講錯時會停頓後重講同一句。請找出所有重講的段落，列出「刪除：起訖時間碼／保留：起訖時間碼」的清單，並標出哪些地方適合加畫面或動畫。</pre>
+</li><li class="card cat-marketing" data-cat="marketing" data-tools="gemini claude-code google-antigravity" data-text="中文文章翻成英文發佈時，連截圖裡的中文也讓 gemini 重畫 用中文寫作、想同時經營英文讀者的部落客和技術作者 gemini claude code google antigravity 行銷 作者平常先用中文寫技術文章，再用自己寫的工具把 dev.to 草稿一次翻成英文。他發現文字翻好了、截圖還是中文，於是加了新功能：偵測到圖片含中文時，請 gemini 重畫英文版並替換。工具 readme 說會先驗證新圖和原圖一致再上傳替換。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../translate-blog-and-redraw-screenshots/">中文文章翻成英文發佈時，連截圖裡的中文也讓 Gemini 重畫</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>用中文寫作、想同時經營英文讀者的部落客和技術作者</p>
+<div class="tools"><span class="tool"><i style="background:#4285f4"></i>Gemini</span><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i style="background:#4285f4"></i>Google Antigravity</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-translate-blog-and-redraw-screenshots" aria-label="複製「中文文章翻成英文發佈時，連截圖裡的中文也讓 Gemini 重畫」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-translate-blog-and-redraw-screenshots" hidden>把這篇繁體中文技術文章翻成自然的英文：保留所有 Markdown 標題、連結和程式碼區塊不動；專有名詞第一次出現時保留原文；語氣像工程師寫給工程師。最後列出你不確定怎麼翻的詞。</pre>
+</li><li class="card cat-marketing" data-cat="marketing" data-tools="claude-code chatgpt contentskills" data-text="讓 ai agent 寫分鏡、你在網頁上審，再自動做出短直式影片 要大量產出 reels、shorts、tiktok 的小編和創作者 claude code chatgpt contentskills 行銷 contentskills 是開源專案：agent 先寫分鏡並傳一個連結給你，你在網頁 app 看即時預覽、留意見、核准後影片才產出。專案還附品牌簡介、貼文撰寫、評分、hook、改寫和排程等寫作 skills。readme 說全部在你自己的電腦上跑，不會上傳。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>行銷</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../contentskills-short-vertical-videos/">讓 AI agent 寫分鏡、你在網頁上審，再自動做出短直式影片</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要大量產出 Reels、Shorts、TikTok 的小編和創作者</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i style="background:#10a37f"></i>ChatGPT</span><span class="tool"><i></i>ContentSkills</span></div>
+<div class="card-foot"><span class="src-chip">github.com</span>
+<button class="quick-copy" type="button" data-copy="p-contentskills-short-vertical-videos" aria-label="複製「讓 AI agent 寫分鏡、你在網頁上審，再自動做出短直式影片」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-contentskills-short-vertical-videos" hidden>幫我為這個主題寫一支 30 秒直式短影音分鏡：［主題］。受眾：［受眾］。格式：前 3 秒 hook、3～5 個畫面（每個畫面寫畫面內容、字幕、旁白）、結尾行動呼籲。用台灣口語，字幕每行不超過 14 字。</pre>
+</li></ul></section>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><nav class="toc" aria-label="本頁目錄"><p class="toc-h">本頁目錄</p><ol><li><a href="#summary">原文在說什麼</a></li><li><a href="#steps">怎麼做</a></li><li><a href="#prompt-h">可複製的提示詞</a></li><li><a href="#source">原始出處</a></li><li><a href="#related">同分類的其他用法</a></li></ol></nav><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
 <script src="../../site.js" defer></script>
 </body></html>

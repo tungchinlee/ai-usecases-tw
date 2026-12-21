@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>家裡有怪味找不到原因？先叫 AI 問你問題｜AI 用法大全</title>
 <meta name="description" content="家裡有怪味找不到原因？先叫 AI 問你問題。適合遇到家裡小問題、不知道從哪查起的人。附步驟、可複製提示詞和原始出處（DEV Community）。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/ask-me-questions-first-home-problem/">
@@ -12,39 +13,89 @@
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "家裡有怪味找不到原因？先叫 AI 問你問題", "description": "同一篇回顧提到，她家有揮之不去的貓食味道，告訴 Claude 可以盡量問問題後，才找到真正的來源，接著挑了空氣清淨機。她也提到先講明條件（例如家裡有 3 隻貓）能幫 AI 發現你問錯問題。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://dev.to/cseeman/ai-for-everything-besides-coding-4hen", "tool": [{"@type": "HowToTool", "name": "Claude"}], "step": [{"@type": "HowToStep", "position": 1, "text": "描述問題，並明確要求 AI 先問你問題，不要馬上給答案。"}, {"@type": "HowToStep", "position": 2, "text": "誠實回答每一題，包含你覺得不相關的細節。"}, {"@type": "HowToStep", "position": 3, "text": "依它縮小的範圍去現場檢查。"}, {"@type": "HowToStep", "position": 4, "text": "找到原因後再請它推薦解法。"}]}</script>
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/life/">生活</a></p>
-<article class="case-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/" aria-current="page">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../../c/life/">生活</a></nav>
+<article class="article cat-life">
+<header class="art-head"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span>
 <h1>家裡有怪味找不到原因？先叫 AI 問你問題</h1>
-<dl class="facts"><dt>適合誰</dt><dd>遇到家裡小問題、不知道從哪查起的人</dd><dt>用到的工具</dt><dd><a href="../../t/claude/">Claude</a></dd><dt>分類</dt><dd><a href="../../c/life/">生活</a></dd></dl>
-<h2>原文在說什麼</h2>
-<p>同一篇回顧提到，她家有揮之不去的貓食味道，告訴 Claude 可以盡量問問題後，才找到真正的來源，接著挑了空氣清淨機。她也提到先講明條件（例如家裡有 3 隻貓）能幫 AI 發現你問錯問題。</p>
-<h2>怎麼做（本站整理）</h2>
-<ol class="steps"><li>描述問題，並明確要求 AI 先問你問題，不要馬上給答案。</li><li>誠實回答每一題，包含你覺得不相關的細節。</li><li>依它縮小的範圍去現場檢查。</li><li>找到原因後再請它推薦解法。</li></ol>
-<h2>可複製的提示詞</h2>
+<dl class="facts"><div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>適合誰</dt><dd>遇到家裡小問題、不知道從哪查起的人</dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>上手時間</dt><dd>5 分鐘上手<small>（本站估計）</small></dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>用到的工具</dt><dd class="tools"><a class="tool" href="../../t/claude/"><i style="background:#d97757"></i>Claude</a></dd></div></dl></header>
+<section aria-labelledby="summary"><h2 id="summary">原文在說什麼</h2><p class="lead">同一篇回顧提到，她家有揮之不去的貓食味道，告訴 Claude 可以盡量問問題後，才找到真正的來源，接著挑了空氣清淨機。她也提到先講明條件（例如家裡有 3 隻貓）能幫 AI 發現你問錯問題。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">怎麼做<small>本站整理</small></h2><ol class="steps"><li><span class="n" aria-hidden="true">1</span><p>描述問題，並明確要求 AI 先問你問題，不要馬上給答案。</p></li><li><span class="n" aria-hidden="true">2</span><p>誠實回答每一題，包含你覺得不相關的細節。</p></li><li><span class="n" aria-hidden="true">3</span><p>依它縮小的範圍去現場檢查。</p></li><li><span class="n" aria-hidden="true">4</span><p>找到原因後再請它推薦解法。</p></li></ol></section>
+<section aria-labelledby="prompt-h"><h2 id="prompt-h">可複製的提示詞</h2>
 <p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
-<div class="prompt"><pre id="prompt">我家有［問題描述］。先不要給建議。請先問我問題來找出原因，一次問一題，問到你有足夠資訊為止，最多 10 題。之後列出最可能的 3 個原因和各自的檢查方法。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
-<h2>原始出處</h2>
-<div class="source"><p><a class="src" href="https://dev.to/cseeman/ai-for-everything-besides-coding-4hen" rel="noopener" target="_blank">AI for everything besides coding</a></p>
-<p class="meta">作者：Christine Seeman · 來源：DEV Community · 發表日期：2026-10-28</p>
-<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+<div class="prompt"><div class="prompt-bar"><span>範例提示詞</span><button class="copy" type="button" data-copy="prompt"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div><pre id="prompt">我家有［問題描述］。先不要給建議。請先問我問題來找出原因，一次問一題，問到你有足夠資訊為止，最多 10 題。之後列出最可能的 3 個原因和各自的檢查方法。</pre></div></section>
+<section aria-labelledby="source"><h2 id="source">原始出處</h2>
+<div class="source-card"><span class="src-badge" aria-hidden="true">D</span><div>
+<p class="src-site">DEV Community · 2026-10-28</p>
+<p><a class="src" href="https://dev.to/cseeman/ai-for-everything-besides-coding-4hen" rel="noopener" target="_blank">AI for everything besides coding<svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+<p class="src-meta">作者：Christine Seeman</p></div></div>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></section>
 </article>
-<h2>同分類的其他用法</h2>
-<ul class="cases"><li class="case" data-text="開手機鏡頭讓 chatgpt 看著你修洗碗機、換輪胎 家電、車子出小狀況想自己處理的人 chatgpt 生活"><a href="../chatgpt-live-video-home-repair/"><span class="tag">生活</span><strong>開手機鏡頭讓 ChatGPT 看著你修洗碗機、換輪胎</strong><span class="meta">ChatGPT · openai.com 2026-12-18</span></a></li><li class="case" data-text="出國溝通：讓 claude 在一支手機上當兩個人的即時口譯 出國旅行、跟外國客戶或親戚溝通的人 claude 生活"><a href="../claude-live-translation-two-people/"><span class="tag">生活</span><strong>出國溝通：讓 Claude 在一支手機上當兩個人的即時口譯</strong><span class="meta">Claude · claude.com 2026-12-17</span></a></li><li class="case" data-text="把長輩留下的族譜資料，變成看得懂的祖先生活故事 家裡有族譜、老照片，想多了解祖先的人 任一 ai 聊天工具 生活"><a href="../genealogy-records-to-life-stories/"><span class="tag">生活</span><strong>把長輩留下的族譜資料，變成看得懂的祖先生活故事</strong><span class="meta">任一 AI 聊天工具 · Hacker News 2026-12-15</span></a></li><li class="case" data-text="國外食譜的杯、湯匙、盎司，請 ai 一次換算成公克 照美式食譜做菜、烘焙的人 任一 ai 聊天工具 生活"><a href="../convert-recipes-to-grams/"><span class="tag">生活</span><strong>國外食譜的杯、湯匙、盎司，請 AI 一次換算成公克</strong><span class="meta">任一 AI 聊天工具 · Hacker News 2026-12-15</span></a></li><li class="case" data-text="派對歌單加冷知識：ai 選歌、查證，還做成電視播放器 要辦聚會、喜歡動手做小玩具的人 任一 ai coding agent、raspberry pi、esp32 生活"><a href="../christmas-party-playlist-with-trivia/"><span class="tag">生活</span><strong>派對歌單加冷知識：AI 選歌、查證，還做成電視播放器</strong><span class="meta">任一 AI coding agent、Raspberry Pi、ESP32 · Hacker News 2026-12-15</span></a></li><li class="case" data-text="android 電視又慢又多廣告？讓 claude code 透過 wi-fi 幫你精簡 家裡 android 電視卡頓、首頁塞滿推薦的人 claude code、cleanyourtv 生活"><a href="../android-tv-debloat-claude-code/"><span class="tag">生活</span><strong>Android 電視又慢又多廣告？讓 Claude Code 透過 Wi-Fi 幫你精簡</strong><span class="meta">Claude Code、CleanYourTV · DEV Community 2026-11-18</span></a></li></ul>
+<section class="related" aria-labelledby="related"><h2 id="related">同分類的其他用法</h2>
+<ul class="grid"><li class="card cat-life" data-cat="life" data-tools="chatgpt" data-text="開手機鏡頭讓 chatgpt 看著你修洗碗機、換輪胎 家電、車子出小狀況想自己處理的人 chatgpt 生活 openai 2026-12-18 推出 gpt-live-1.2，chatgpt 的即時視訊和螢幕分享可用在：辨認眼前的東西、一步步帶你修洗碗機或換輪胎、跟著食譜做菜、翻譯菜單和路標、分享畫面讓它帶你填表。官方說明限制：可能漏看快速動作、讀錯小字，或誤以為你做完了其實跳過的步驟。目前 ios、android 的 plus、pro、business、enterprise 可用。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../chatgpt-live-video-home-repair/">開手機鏡頭讓 ChatGPT 看著你修洗碗機、換輪胎</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>家電、車子出小狀況想自己處理的人</p>
+<div class="tools"><span class="tool"><i style="background:#10a37f"></i>ChatGPT</span></div>
+<div class="card-foot"><span class="src-chip">openai.com</span>
+<button class="quick-copy" type="button" data-copy="p-chatgpt-live-video-home-repair" aria-label="複製「開手機鏡頭讓 ChatGPT 看著你修洗碗機、換輪胎」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-chatgpt-live-video-home-repair" hidden>我要修［家電／問題］，型號在鏡頭裡。請一步一步帶我做，每次只說一個步驟，等我說「好了」並讓你看過畫面再繼續。開始前先告訴我要準備哪些工具、要不要先斷電。</pre>
+</li><li class="card cat-life" data-cat="life" data-tools="claude" data-text="出國溝通：讓 claude 在一支手機上當兩個人的即時口譯 出國旅行、跟外國客戶或親戚溝通的人 claude 生活 anthropic 2026-12-17 宣布手機版 claude 的即時翻譯（beta）：兩個人共用一支 iphone 或 android 手機，claude 把雙方說的話翻譯並唸出來。適用 pro、max、ultra 方案。官方文章沒有列出完整支援語言清單，也沒提到繁體中文或粵語。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../claude-live-translation-two-people/">出國溝通：讓 Claude 在一支手機上當兩個人的即時口譯</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>出國旅行、跟外國客戶或親戚溝通的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude</span></div>
+<div class="card-foot"><span class="src-chip">claude.com</span>
+<button class="quick-copy" type="button" data-copy="p-claude-live-translation-two-people" aria-label="複製「出國溝通：讓 Claude 在一支手機上當兩個人的即時口譯」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-claude-live-translation-two-people" hidden>我要跟一位說［語言］的［店員／房東／醫生］溝通。請當我們的口譯：我說中文時翻成［語言］唸出來，對方說話時翻成繁體中文。遇到價格、時間、地址時，翻譯後再重複一次數字讓雙方確認。</pre>
+</li><li class="card cat-life" data-cat="life" data-tools="" data-text="把長輩留下的族譜資料，變成看得懂的祖先生活故事 家裡有族譜、老照片，想多了解祖先的人 任一 ai 聊天工具 生活 一位 hacker news 使用者的祖母熱愛族譜，留下的多是有缺漏和矛盾的事實樹。他和 ai 討論這些資料後，ai 用歷史背景描述祖先當時面對的壓力、吃什麼、教會生活如何。他承認這是推測，但認為是有統計根據的推測。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../genealogy-records-to-life-stories/">把長輩留下的族譜資料，變成看得懂的祖先生活故事</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>家裡有族譜、老照片，想多了解祖先的人</p>
+<div class="tools"><span class="tool"><i></i>任一 AI 聊天工具</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-genealogy-records-to-life-stories" aria-label="複製「把長輩留下的族譜資料，變成看得懂的祖先生活故事」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-genealogy-records-to-life-stories" hidden>以下是我的族譜片段：［姓名、生卒年、地點、職業］。請描述這位祖先可能的生活：當時當地的經濟、飲食、宗教、重大事件。請分兩欄寫：「有史料支持的背景」和「合理推測」，推測的部分不要寫得像事實。</pre>
+</li><li class="card cat-life" data-cat="life" data-tools="" data-text="國外食譜的杯、湯匙、盎司，請 ai 一次換算成公克 照美式食譜做菜、烘焙的人 任一 ai 聊天工具 生活 一位 hacker news 使用者說，他用 ai 把美式體積和重量單位的食譜換算成公克，效果很好。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../convert-recipes-to-grams/">國外食譜的杯、湯匙、盎司，請 AI 一次換算成公克</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>照美式食譜做菜、烘焙的人</p>
+<div class="tools"><span class="tool"><i></i>任一 AI 聊天工具</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-convert-recipes-to-grams" aria-label="複製「國外食譜的杯、湯匙、盎司，請 AI 一次換算成公克」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-convert-recipes-to-grams" hidden>把以下食譜的材料換算成公克（液體可用毫升）。表格欄位：材料、原始份量、公克、你用的換算依據。麵粉、糖、奶油這類密度差異大的材料請特別標註。
+［貼上材料表］</pre>
+</li><li class="card cat-life" data-cat="life" data-tools="raspberry-pi esp32" data-text="派對歌單加冷知識：ai 選歌、查證，還做成電視播放器 要辦聚會、喜歡動手做小玩具的人 任一 ai coding agent raspberry pi esp32 生活 一位使用者為聖誕派對請 ai 找老聖誕歌、排歌單（指定排除某首歌），並為每首歌寫十幾則冷知識再查證。最後用有觸控螢幕的 esp32 當遙控器，樹莓派接電視播放音樂並同步顯示冷知識。他說整個過程用語音輸入，沒打字，賓客反應很好。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../christmas-party-playlist-with-trivia/">派對歌單加冷知識：AI 選歌、查證，還做成電視播放器</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要辦聚會、喜歡動手做小玩具的人</p>
+<div class="tools"><span class="tool"><i></i>任一 AI coding agent</span><span class="tool"><i></i>Raspberry Pi</span><span class="tool"><i></i>ESP32</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-christmas-party-playlist-with-trivia" aria-label="複製「派對歌單加冷知識：AI 選歌、查證，還做成電視播放器」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-christmas-party-playlist-with-trivia" hidden>幫我排一份 2 小時的派對歌單，主題［主題］，風格［年代或曲風］，不要放［排除的歌］。每首歌附 3 則冷知識，每則附可查證的來源；找不到來源的冷知識不要寫。輸出成表格：曲名、歌手、年份、冷知識、來源。</pre>
+</li><li class="card cat-life" data-cat="life" data-tools="claude-code cleanyourtv" data-text="android 電視又慢又多廣告？讓 claude code 透過 wi-fi 幫你精簡 家裡 android 電視卡頓、首頁塞滿推薦的人 claude code cleanyourtv 生活 作者用 cleanyourtv 搭配 claude code，透過 wi-fi 和電視內建的 android 偵錯橋（adb）精簡電視：先備份套件清單，停用贊助和遙測套件，做一個簡單的啟動器設為首頁。沒有解除安裝、不需要 root，也保留一行指令就能還原。他說電視變快也更好用，但事前準備建置環境需要注意。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg>生活</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../android-tv-debloat-claude-code/">Android 電視又慢又多廣告？讓 Claude Code 透過 Wi-Fi 幫你精簡</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>家裡 Android 電視卡頓、首頁塞滿推薦的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i></i>CleanYourTV</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-android-tv-debloat-claude-code" aria-label="複製「Android 電視又慢又多廣告？讓 Claude Code 透過 Wi-Fi 幫你精簡」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-android-tv-debloat-claude-code" hidden>我要用 adb 透過 Wi-Fi 精簡 Android 電視（IP：［IP］）。第一步只做這兩件事：1) 列出所有已安裝套件並存成 packages-backup.txt 2) 寫出還原用的指令。不要停用任何東西，等我確認備份後再一起挑要停用的套件。</pre>
+</li></ul></section>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><nav class="toc" aria-label="本頁目錄"><p class="toc-h">本頁目錄</p><ol><li><a href="#summary">原文在說什麼</a></li><li><a href="#steps">怎麼做</a></li><li><a href="#prompt-h">可複製的提示詞</a></li><li><a href="#source">原始出處</a></li><li><a href="#related">同分類的其他用法</a></li></ol></nav><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
 <script src="../../site.js" defer></script>
 </body></html>

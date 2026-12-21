@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站｜AI 用法大全</title>
 <meta name="description" content="80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站。適合沒有程式背景、想把自己的想法做成網站的人。附步驟、可複製提示詞和原始出處（Hacker News）。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/wisdom-table-built-on-ipad/">
@@ -12,39 +13,90 @@
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站", "description": "一位 80 歲的作者（當過裁縫、共同創辦 The Farm 社區和出版社、修禪六十年）說他不是程式設計師，花了幾個月在 iPad 上跟 Claude 對話做出 wisdomtable.ai：提出一個真實問題，從 79 個人物聲音中選最多 10 個一起回答。他特別說明回覆是 AI 依各人物的教導想像出來的，不是引言，網站上也這樣標示。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://news.ycombinator.com/item?id=50927560", "tool": [{"@type": "HowToTool", "name": "Claude"}], "step": [{"@type": "HowToStep", "position": 1, "text": "先用一段話寫清楚你想做的東西和給誰用。"}, {"@type": "HowToStep", "position": 2, "text": "請 Claude 把它拆成幾個小步驟，一次只做一步。"}, {"@type": "HowToStep", "position": 3, "text": "每做完一步就自己試用，把感覺不對的地方用白話告訴它。"}, {"@type": "HowToStep", "position": 4, "text": "如果內容是 AI 生成的，在網站上清楚標示。"}]}</script>
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/learning/">學習</a></p>
-<article class="case-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/" aria-current="page">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../../c/learning/">學習</a></nav>
+<article class="article cat-learning">
+<header class="art-head"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span>
 <h1>80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站</h1>
-<dl class="facts"><dt>適合誰</dt><dd>沒有程式背景、想把自己的想法做成網站的人</dd><dt>用到的工具</dt><dd><a href="../../t/claude/">Claude</a></dd><dt>分類</dt><dd><a href="../../c/learning/">學習</a></dd></dl>
-<h2>原文在說什麼</h2>
-<p>一位 80 歲的作者（當過裁縫、共同創辦 The Farm 社區和出版社、修禪六十年）說他不是程式設計師，花了幾個月在 iPad 上跟 Claude 對話做出 wisdomtable.ai：提出一個真實問題，從 79 個人物聲音中選最多 10 個一起回答。他特別說明回覆是 AI 依各人物的教導想像出來的，不是引言，網站上也這樣標示。</p>
-<h2>怎麼做（本站整理）</h2>
-<ol class="steps"><li>先用一段話寫清楚你想做的東西和給誰用。</li><li>請 Claude 把它拆成幾個小步驟，一次只做一步。</li><li>每做完一步就自己試用，把感覺不對的地方用白話告訴它。</li><li>如果內容是 AI 生成的，在網站上清楚標示。</li></ol>
-<h2>可複製的提示詞</h2>
+<dl class="facts"><div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>適合誰</dt><dd>沒有程式背景、想把自己的想法做成網站的人</dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>上手時間</dt><dd>5 分鐘上手<small>（本站估計）</small></dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>用到的工具</dt><dd class="tools"><a class="tool" href="../../t/claude/"><i style="background:#d97757"></i>Claude</a></dd></div></dl></header>
+<section aria-labelledby="summary"><h2 id="summary">原文在說什麼</h2><p class="lead">一位 80 歲的作者（當過裁縫、共同創辦 The Farm 社區和出版社、修禪六十年）說他不是程式設計師，花了幾個月在 iPad 上跟 Claude 對話做出 wisdomtable.ai：提出一個真實問題，從 79 個人物聲音中選最多 10 個一起回答。他特別說明回覆是 AI 依各人物的教導想像出來的，不是引言，網站上也這樣標示。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">怎麼做<small>本站整理</small></h2><ol class="steps"><li><span class="n" aria-hidden="true">1</span><p>先用一段話寫清楚你想做的東西和給誰用。</p></li><li><span class="n" aria-hidden="true">2</span><p>請 Claude 把它拆成幾個小步驟，一次只做一步。</p></li><li><span class="n" aria-hidden="true">3</span><p>每做完一步就自己試用，把感覺不對的地方用白話告訴它。</p></li><li><span class="n" aria-hidden="true">4</span><p>如果內容是 AI 生成的，在網站上清楚標示。</p></li></ol></section>
+<section aria-labelledby="prompt-h"><h2 id="prompt-h">可複製的提示詞</h2>
 <p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
-<div class="prompt"><pre id="prompt">我不會寫程式，只有一台 iPad。我想做一個網站：［用一段話描述］。請帶我一步一步做：每一步告訴我要做什麼、在哪裡操作，一次只給一步，等我說「好了」再給下一步。先建議最簡單、免費的方式。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
-<h2>原始出處</h2>
-<div class="source"><p><a class="src" href="https://news.ycombinator.com/item?id=50927560" rel="noopener" target="_blank">Show HN: I&#x27;m 80 and built a wisdom playground with AI</a></p>
-<p class="meta">作者：wisdomtable.ai 作者 · 來源：Hacker News · 發表日期：2026-12-16</p>
-<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+<div class="prompt"><div class="prompt-bar"><span>範例提示詞</span><button class="copy" type="button" data-copy="prompt"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div><pre id="prompt">我不會寫程式，只有一台 iPad。我想做一個網站：［用一段話描述］。請帶我一步一步做：每一步告訴我要做什麼、在哪裡操作，一次只給一步，等我說「好了」再給下一步。先建議最簡單、免費的方式。</pre></div></section>
+<section aria-labelledby="source"><h2 id="source">原始出處</h2>
+<div class="source-card"><span class="src-badge" aria-hidden="true">H</span><div>
+<p class="src-site">Hacker News · 2026-12-16</p>
+<p><a class="src" href="https://news.ycombinator.com/item?id=50927560" rel="noopener" target="_blank">Show HN: I&#x27;m 80 and built a wisdom playground with AI<svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+<p class="src-meta">作者：wisdomtable.ai 作者</p></div></div>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></section>
 </article>
-<h2>同分類的其他用法</h2>
-<ul class="cases"><li class="case" data-text="論文圖表要用 tikz？請 ai 幫你產生程式碼 用 latex 寫論文的研究生和研究人員 任一 ai 聊天工具 學習"><a href="../tikz-figures-for-papers/"><span class="tag">學習</span><strong>論文圖表要用 TikZ？請 AI 幫你產生程式碼</strong><span class="meta">任一 AI 聊天工具 · Hacker News 2026-12-15</span></a></li><li class="case" data-text="用 chatgpt skydive 讓 ai 在你的螢幕上圈出下一步要點哪裡 學新軟體、常找不到功能在哪的人 chatgpt 學習"><a href="../skydive-teach-me-software/"><span class="tag">學習</span><strong>用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡</strong><span class="meta">ChatGPT · openai.com 2026-12-14</span></a></li><li class="case" data-text="寫小說時讓 ai 只幫你整理角色和伏筆，一個字都不替你寫 寫小說、長篇作品，怕寫作能力退化的人 foolscap 學習"><a href="../foolscap-writing-app-never-writes/"><span class="tag">學習</span><strong>寫小說時讓 AI 只幫你整理角色和伏筆，一個字都不替你寫</strong><span class="meta">Foolscap · Hacker News 2026-11-19</span></a></li><li class="case" data-text="用 claude 幫剛搬到國外的家人做一個好玩的語言學習 app 想幫家人、小孩做客製化學習工具的人 claude 學習"><a href="../build-language-learning-app-for-family/"><span class="tag">學習</span><strong>用 Claude 幫剛搬到國外的家人做一個好玩的語言學習 App</strong><span class="meta">Claude · Hacker News 2026-11-08</span></a></li><li class="case" data-text="看不懂合約或法律文件時，請 ai 先說明這類條款的常見寫法 要簽約、讀條款，但不是法律背景的人 claude 學習"><a href="../understand-complex-legal-document/"><span class="tag">學習</span><strong>看不懂合約或法律文件時，請 AI 先說明這類條款的常見寫法</strong><span class="meta">Claude · ben.stolovitz.com 2026-10-31</span></a></li><li class="case" data-text="準備證照考試：請 claude 出題考你，而不是讓它講課 準備證照、執照、檢定考試的人 claude 學習"><a href="../claude-exam-quiz-practice/"><span class="tag">學習</span><strong>準備證照考試：請 Claude 出題考你，而不是讓它講課</strong><span class="meta">Claude · ben.stolovitz.com 2026-10-31</span></a></li></ul>
+<section class="related" aria-labelledby="related"><h2 id="related">同分類的其他用法</h2>
+<ul class="grid"><li class="card cat-learning" data-cat="learning" data-tools="" data-text="論文圖表要用 tikz？請 ai 幫你產生程式碼 用 latex 寫論文的研究生和研究人員 任一 ai 聊天工具 學習 一位 hacker news 使用者說他用 ai 為科學論文的圖產生 tikz 繪圖程式碼，也用它產生需要的 shell 指令。他總結：不是某個大任務被自動化，而是很多瑣碎小事。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../tikz-figures-for-papers/">論文圖表要用 TikZ？請 AI 幫你產生程式碼</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>用 LaTeX 寫論文的研究生和研究人員</p>
+<div class="tools"><span class="tool"><i></i>任一 AI 聊天工具</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-tikz-figures-for-papers" aria-label="複製「論文圖表要用 TikZ？請 AI 幫你產生程式碼」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-tikz-figures-for-papers" hidden>幫我寫可直接編譯的 TikZ 程式碼（含 \documentclass{standalone}）：畫一個流程圖，節點依序是［A］→［B］→［C］，B 另外有一條虛線箭頭回到 A，標籤為「失敗重試」。字型用預設，節點用圓角矩形，整體寬度不超過 8cm。</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="chatgpt" data-text="用 chatgpt skydive 讓 ai 在你的螢幕上圈出下一步要點哪裡 學新軟體、常找不到功能在哪的人 chatgpt 學習 openai 2026-12-14 介紹 skydive：把語音或文字要求變成電腦上的操作，能看螢幕、點擊、打字、切換 app，你可以看它操作並隨時改方向。官方舉的例子包括教你用修圖軟體的圖層遮色片、圈出要點的位置。macos 版先開放給部分地區的 pro 和 business premium 使用者，12/18 更新說 windows 版也已推出。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../skydive-teach-me-software/">用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>學新軟體、常找不到功能在哪的人</p>
+<div class="tools"><span class="tool"><i style="background:#10a37f"></i>ChatGPT</span></div>
+<div class="card-foot"><span class="src-chip">openai.com</span>
+<button class="quick-copy" type="button" data-copy="p-skydive-teach-me-software" aria-label="複製「用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-skydive-teach-me-software" hidden>我在用［軟體名稱］，想學會［功能，例如圖層遮色片］。請一步一步教我，每一步在螢幕上圈出要點的位置，讓我自己點，等我做完再給下一步。不要替我操作。</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="foolscap" data-text="寫小說時讓 ai 只幫你整理角色和伏筆，一個字都不替你寫 寫小說、長篇作品，怕寫作能力退化的人 foolscap 學習 foolscap 的作者想做一個加強而不是取代人類創作的工具：它在你寫作時讀稿，找出角色、想法、情節線和還沒收尾的地方，你可以回應它找到的東西；旁邊有一個 agent 可以詢問關於書的問題，但它從不寫進你的作品。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>約 30 分鐘</span></div>
+<h3><a class="stretch" href="../foolscap-writing-app-never-writes/">寫小說時讓 AI 只幫你整理角色和伏筆，一個字都不替你寫</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>寫小說、長篇作品，怕寫作能力退化的人</p>
+<div class="tools"><span class="tool"><i></i>Foolscap</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-foolscap-writing-app-never-writes" aria-label="複製「寫小說時讓 AI 只幫你整理角色和伏筆，一個字都不替你寫」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-foolscap-writing-app-never-writes" hidden>讀以下章節，但不要改寫或續寫任何內容。只列出：1) 出場角色和他們這章的目標 2) 目前進行中的情節線 3) 埋下但還沒收尾的伏筆（附原文位置）4) 前後矛盾的地方。
+［貼上章節］</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="claude" data-text="用 claude 幫剛搬到國外的家人做一個好玩的語言學習 app 想幫家人、小孩做客製化學習工具的人 claude 學習 一位 hacker news 使用者說他每天用 claude pro 做新 app 或網站，最近一個是給剛搬到德國的女友做的德文學習 app，讓她用有趣的方式學德文。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../build-language-learning-app-for-family/">用 Claude 幫剛搬到國外的家人做一個好玩的語言學習 App</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想幫家人、小孩做客製化學習工具的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-build-language-learning-app-for-family" aria-label="複製「用 Claude 幫剛搬到國外的家人做一個好玩的語言學習 App」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-build-language-learning-app-for-family" hidden>幫我做一個單一 HTML 檔的［語言］學習小遊戲，給剛搬到當地的成人初學者。內容：超市、搭車、看醫生三個情境，各 10 個常用句；玩法是看中文選正確的外語句子，答對累積分數，答錯顯示正確答案和發音提示。不需要後端，資料寫在檔案裡。</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="claude" data-text="看不懂合約或法律文件時，請 ai 先說明這類條款的常見寫法 要簽約、讀條款，但不是法律背景的人 claude 學習 ben stolovitz 提到他用 claude 解釋一份複雜法律文件的一般寫法；做文獻查詢時他也提醒，llm 可以替任何前提找到支持，要再請教真正的專家。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../understand-complex-legal-document/">看不懂合約或法律文件時，請 AI 先說明這類條款的常見寫法</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>要簽約、讀條款，但不是法律背景的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude</span></div>
+<div class="card-foot"><span class="src-chip">ben.stolovitz.com</span>
+<button class="quick-copy" type="button" data-copy="p-understand-complex-legal-document" aria-label="複製「看不懂合約或法律文件時，請 AI 先說明這類條款的常見寫法」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-understand-complex-legal-document" hidden>以下是一份［合約類型］（已遮蔽個資）：［貼上］。
+請逐條用白話解釋，每條說明：這條在規定什麼、這類條款通常的用意、對我可能有什麼影響。最後列出我該問對方或律師的 5 個問題。你不是律師，不要給「可以簽／不要簽」的結論。</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="claude" data-text="準備證照考試：請 claude 出題考你，而不是讓它講課 準備證照、執照、檢定考試的人 claude 學習 ben stolovitz 說他用 claude 練習緊急救護（ems）通報和 emt 考題，並給了一個建議：直接要求它出題考你，因為「家教模式」容易聊著聊著就偏掉。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../claude-exam-quiz-practice/">準備證照考試：請 Claude 出題考你，而不是讓它講課</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>準備證照、執照、檢定考試的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude</span></div>
+<div class="card-foot"><span class="src-chip">ben.stolovitz.com</span>
+<button class="quick-copy" type="button" data-copy="p-claude-exam-quiz-practice" aria-label="複製「準備證照考試：請 Claude 出題考你，而不是讓它講課」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-claude-exam-quiz-practice" hidden>我在準備［證照名稱］考試，範圍是［章節］。請一次出一題選擇題，等我回答後再告訴我對錯和理由。我答錯的觀念，隔幾題再出一題類似的考我。每 10 題給我一次弱點總結。</pre>
+</li></ul></section>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><nav class="toc" aria-label="本頁目錄"><p class="toc-h">本頁目錄</p><ol><li><a href="#summary">原文在說什麼</a></li><li><a href="#steps">怎麼做</a></li><li><a href="#prompt-h">可複製的提示詞</a></li><li><a href="#source">原始出處</a></li><li><a href="#related">同分類的其他用法</a></li></ol></nav><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
 <script src="../../site.js" defer></script>
 </body></html>

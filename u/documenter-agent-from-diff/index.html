@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>讓文件 agent 從程式碼改動寫文件，再拿程式碼核對自己的草稿｜AI 用法大全</title>
 <meta name="description" content="讓文件 agent 從程式碼改動寫文件，再拿程式碼核對自己的草稿。適合文件常跟不上程式碼的團隊。附步驟、可複製提示詞和原始出處（DEV Community）。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/documenter-agent-from-diff/">
@@ -12,39 +13,92 @@
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "讓文件 agent 從程式碼改動寫文件，再拿程式碼核對自己的草稿", "description": "同一系列的另一篇：他的 documenter agent 在 QA 通過後啟動，讀需求單和改過的檔案，依「程式碼現在做什麼」寫文件，而不是依原本的計畫；寫完再拿草稿對照程式碼檢查。作者也承認同一個 agent 自我檢查比不上第二個讀者。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm", "tool": [{"@type": "HowToTool", "name": "Claude Code"}], "step": [{"@type": "HowToStep", "position": 1, "text": "在測試通過後才啟動文件 agent。"}, {"@type": "HowToStep", "position": 2, "text": "只給它需求單、diff 和現有文件。"}, {"@type": "HowToStep", "position": 3, "text": "要求它依程式碼現況寫，並逐段對照程式碼確認。"}, {"@type": "HowToStep", "position": 4, "text": "重要文件仍由人再讀一次。"}]}</script>
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/coding/">寫程式</a></p>
-<article class="case-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/" aria-current="page">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../../c/coding/">寫程式</a></nav>
+<article class="article cat-coding">
+<header class="art-head"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span>
 <h1>讓文件 agent 從程式碼改動寫文件，再拿程式碼核對自己的草稿</h1>
-<dl class="facts"><dt>適合誰</dt><dd>文件常跟不上程式碼的團隊</dd><dt>用到的工具</dt><dd><a href="../../t/claude-code/">Claude Code</a></dd><dt>分類</dt><dd><a href="../../c/coding/">寫程式</a></dd></dl>
-<h2>原文在說什麼</h2>
-<p>同一系列的另一篇：他的 documenter agent 在 QA 通過後啟動，讀需求單和改過的檔案，依「程式碼現在做什麼」寫文件，而不是依原本的計畫；寫完再拿草稿對照程式碼檢查。作者也承認同一個 agent 自我檢查比不上第二個讀者。</p>
-<h2>怎麼做（本站整理）</h2>
-<ol class="steps"><li>在測試通過後才啟動文件 agent。</li><li>只給它需求單、diff 和現有文件。</li><li>要求它依程式碼現況寫，並逐段對照程式碼確認。</li><li>重要文件仍由人再讀一次。</li></ol>
-<h2>可複製的提示詞</h2>
+<dl class="facts"><div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>適合誰</dt><dd>文件常跟不上程式碼的團隊</dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>上手時間</dt><dd>需技術背景<small>（本站估計）</small></dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>用到的工具</dt><dd class="tools"><a class="tool" href="../../t/claude-code/"><i style="background:#d97757"></i>Claude Code</a></dd></div></dl></header>
+<section aria-labelledby="summary"><h2 id="summary">原文在說什麼</h2><p class="lead">同一系列的另一篇：他的 documenter agent 在 QA 通過後啟動，讀需求單和改過的檔案，依「程式碼現在做什麼」寫文件，而不是依原本的計畫；寫完再拿草稿對照程式碼檢查。作者也承認同一個 agent 自我檢查比不上第二個讀者。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">怎麼做<small>本站整理</small></h2><ol class="steps"><li><span class="n" aria-hidden="true">1</span><p>在測試通過後才啟動文件 agent。</p></li><li><span class="n" aria-hidden="true">2</span><p>只給它需求單、diff 和現有文件。</p></li><li><span class="n" aria-hidden="true">3</span><p>要求它依程式碼現況寫，並逐段對照程式碼確認。</p></li><li><span class="n" aria-hidden="true">4</span><p>重要文件仍由人再讀一次。</p></li></ol></section>
+<section aria-labelledby="prompt-h"><h2 id="prompt-h">可複製的提示詞</h2>
 <p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
-<div class="prompt"><pre id="prompt">讀這次的 diff 和相關文件。只描述程式碼現在實際的行為，不要寫需求單上計畫但沒實作的東西。寫完後逐段對照程式碼，列出每段對應的檔案和行號；對不上的段落刪掉或標註。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
-<h2>原始出處</h2>
-<div class="source"><p><a class="src" href="https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm" rel="noopener" target="_blank">Why my documenter agent starts from the diff, then checks its own draft</a></p>
-<p class="meta">作者：Shubham · 來源：DEV Community · 發表日期：2026-12-16</p>
-<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+<div class="prompt"><div class="prompt-bar"><span>範例提示詞</span><button class="copy" type="button" data-copy="prompt"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div><pre id="prompt">讀這次的 diff 和相關文件。只描述程式碼現在實際的行為，不要寫需求單上計畫但沒實作的東西。寫完後逐段對照程式碼，列出每段對應的檔案和行號；對不上的段落刪掉或標註。</pre></div></section>
+<section aria-labelledby="source"><h2 id="source">原始出處</h2>
+<div class="source-card"><span class="src-badge" aria-hidden="true">D</span><div>
+<p class="src-site">DEV Community · 2026-12-16</p>
+<p><a class="src" href="https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm" rel="noopener" target="_blank">Why my documenter agent starts from the diff, then checks its own draft<svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+<p class="src-meta">作者：Shubham</p></div></div>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></section>
 </article>
-<h2>同分類的其他用法</h2>
-<ul class="cases"><li class="case" data-text="精簡 claude.md：刪掉過時指令，每條規則都寫原因 claude.md 越寫越長、規則卻常被忽略的人 claude code 寫程式"><a href="../prune-claude-md-explain-rules/"><span class="tag">寫程式</span><strong>精簡 CLAUDE.md：刪掉過時指令，每條規則都寫原因</strong><span class="meta">Claude Code · claude.dev 2026-12-16</span></a></li><li class="case" data-text="先讓 ai 寫驗收測試、你審過，再讓它寫程式 想讓 coding agent 知道「怎樣才算做完」的工程師 claude code 寫程式"><a href="../acceptance-tests-before-code/"><span class="tag">寫程式</span><strong>先讓 AI 寫驗收測試、你審過，再讓它寫程式</strong><span class="meta">Claude Code · claude.dev 2026-12-16</span></a></li><li class="case" data-text="讓 qa agent 不只跑測試，也檢查測試本身值不值得信 用多個 agent 分工開發、擔心測試假綠燈的人 claude code 寫程式"><a href="../qa-agent-checks-the-tests/"><span class="tag">寫程式</span><strong>讓 QA agent 不只跑測試，也檢查測試本身值不值得信</strong><span class="meta">Claude Code · DEV Community 2026-12-13</span></a></li><li class="case" data-text="大份 log 交給本機模型讀，claude 只負責判斷，省下用量 claude 用量常不夠、電腦上已有本機模型的開發者 claude code、ollama 寫程式"><a href="../local-models-heavy-lifting-claude-thinks/"><span class="tag">寫程式</span><strong>大份 log 交給本機模型讀，Claude 只負責判斷，省下用量</strong><span class="meta">Claude Code、Ollama · DEV Community 2026-12-08</span></a></li><li class="case" data-text="讓 claude code 連上樹莓派，但不要把密碼貼進對話 家裡有樹莓派或小主機、想讓 ai 幫忙維護的人 claude code、codex、raspberry pi 寫程式"><a href="../agent-ssh-raspberry-pi-no-password/"><span class="tag">寫程式</span><strong>讓 Claude Code 連上樹莓派，但不要把密碼貼進對話</strong><span class="meta">Claude Code、Codex、Raspberry Pi · DEV Community 2026-12-01</span></a></li><li class="case" data-text="讓 coding agent 幫你啟動 aws 註冊，直接開始部署 想部署專案、卻卡在雲端帳號設定的新手 claude code、aws 寫程式"><a href="../coding-agent-creates-aws-account/"><span class="tag">寫程式</span><strong>讓 coding agent 幫你啟動 AWS 註冊，直接開始部署</strong><span class="meta">Claude Code、AWS · DEV Community 2026-11-24</span></a></li></ul>
+<section class="related" aria-labelledby="related"><h2 id="related">同分類的其他用法</h2>
+<ul class="grid"><li class="card cat-coding" data-cat="coding" data-tools="claude-code" data-text="精簡 claude.md：刪掉過時指令，每條規則都寫原因 claude.md 越寫越長、規則卻常被忽略的人 claude code 寫程式 同一篇最佳實踐文章建議：用 /doctor prompt-audit 找出並刪除過時指令、資料夾說明和全大寫的 important/must，只留 claude 從程式碼看不出來的事；每條規則附上原因，讓 claude 知道什麼情況不適用。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../prune-claude-md-explain-rules/">精簡 CLAUDE.md：刪掉過時指令，每條規則都寫原因</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>CLAUDE.md 越寫越長、規則卻常被忽略的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span></div>
+<div class="card-foot"><span class="src-chip">claude.dev</span>
+<button class="quick-copy" type="button" data-copy="p-prune-claude-md-explain-rules" aria-label="複製「精簡 CLAUDE.md：刪掉過時指令，每條規則都寫原因」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-prune-claude-md-explain-rules" hidden>幫我審查 CLAUDE.md：1) 標出哪些內容是從程式碼就看得出來的 2) 標出沒有寫原因的規則，替每一條補上「因為……」的版本 3) 給我精簡後的完整版本。不要直接覆寫檔案，先給我看差異。</pre>
+</li><li class="card cat-coding" data-cat="coding" data-tools="claude-code" data-text="先讓 ai 寫驗收測試、你審過，再讓它寫程式 想讓 coding agent 知道「怎樣才算做完」的工程師 claude code 寫程式 anthropic 2026-12-16 的〈rethinking claude code best practices〉建議：先讓 claude 寫定義「完成」的驗收測試，你審過後才改程式，並用 edit 拒絕規則保護這些測試，避免 agent 為了過關改測試。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../acceptance-tests-before-code/">先讓 AI 寫驗收測試、你審過，再讓它寫程式</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想讓 coding agent 知道「怎樣才算做完」的工程師</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span></div>
+<div class="card-foot"><span class="src-chip">claude.dev</span>
+<button class="quick-copy" type="button" data-copy="p-acceptance-tests-before-code" aria-label="複製「先讓 AI 寫驗收測試、你審過，再讓它寫程式」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-acceptance-tests-before-code" hidden>需求：［描述功能］。
+這一步只寫驗收測試，不要改任何實作程式碼。每個測試前用一行註解說明它驗證哪個行為。寫完列出測試清單讓我審核。</pre>
+</li><li class="card cat-coding" data-cat="coding" data-tools="claude-code" data-text="讓 qa agent 不只跑測試，也檢查測試本身值不值得信 用多個 agent 分工開發、擔心測試假綠燈的人 claude code 寫程式 一位開發者的系列文說明他的 qa agent：會跑測試，也檢查測試本身，回傳 pass、fail 或 invalid，而且不能改程式碼或測試。他指出沒有斷言的測試、mock 掉被測對象的測試、被跳過的測試都會「通過」；加上一條關於範圍的書面規則後，在他的測試案例中 10 次都正確回傳 invalid。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../qa-agent-checks-the-tests/">讓 QA agent 不只跑測試，也檢查測試本身值不值得信</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>用多個 agent 分工開發、擔心測試假綠燈的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-qa-agent-checks-the-tests" aria-label="複製「讓 QA agent 不只跑測試，也檢查測試本身值不值得信」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-qa-agent-checks-the-tests" hidden>你是 QA，只能讀檔和執行測試，不能修改任何檔案。
+1) 跑測試 2) 檢查每個相關測試：有沒有斷言、是否 mock 了被測對象、有沒有被跳過、是否涵蓋需求中的範圍 3) 回傳 PASS／FAIL／INVALID 其中之一，INVALID 時列出哪些測試不可信及原因。</pre>
+</li><li class="card cat-coding" data-cat="coding" data-tools="claude-code ollama" data-text="大份 log 交給本機模型讀，claude 只負責判斷，省下用量 claude 用量常不夠、電腦上已有本機模型的開發者 claude code ollama 寫程式 作者做了開源（mit）claude code 外掛 hybrid assist，把讀 300 kb log 找關鍵幾行、打長測試檔這類「不需要思考」的工作交給本機模型，claude 負責審查。他記錄了 70 個 session，坦白說第一版反而變差，並說明後來怎麼修正。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../local-models-heavy-lifting-claude-thinks/">大份 log 交給本機模型讀，Claude 只負責判斷，省下用量</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>Claude 用量常不夠、電腦上已有本機模型的開發者</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i></i>Ollama</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-local-models-heavy-lifting-claude-thinks" aria-label="複製「大份 log 交給本機模型讀，Claude 只負責判斷，省下用量」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-local-models-heavy-lifting-claude-thinks" hidden>（給本機模型）以下是一份錯誤 log。只輸出跟 ERROR 或例外有關的行，每行前面加行號，最多 30 行，不要解釋。
+
+（給 Claude）這是本機模型從 log 擷取的關鍵行：［貼上］。判斷最可能的根本原因，並告訴我還需要看哪幾行原始 log。</pre>
+</li><li class="card cat-coding" data-cat="coding" data-tools="claude-code codex raspberry-pi" data-text="讓 claude code 連上樹莓派，但不要把密碼貼進對話 家裡有樹莓派或小主機、想讓 ai 幫忙維護的人 claude code codex raspberry pi 寫程式 這篇教學建議：自己先設好 ssh 金鑰登入，再讓 agent 呼叫 ssh 用戶端，密碼就不會出現在提示詞、腳本或工具參數裡。作者也提醒，agent 仍然擁有遠端帳號的權限，不貼密碼不代表變成唯讀。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../agent-ssh-raspberry-pi-no-password/">讓 Claude Code 連上樹莓派，但不要把密碼貼進對話</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>家裡有樹莓派或小主機、想讓 AI 幫忙維護的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i style="background:#10a37f"></i>Codex</span><span class="tool"><i></i>Raspberry Pi</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-agent-ssh-raspberry-pi-no-password" aria-label="複製「讓 Claude Code 連上樹莓派，但不要把密碼貼進對話」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-agent-ssh-raspberry-pi-no-password" hidden>用 ssh pi@［主機名稱］ 連到樹莓派，只執行查詢類指令（systemctl status、journalctl、df -h），告訴我 ［服務名稱］ 為什麼停了。不要執行任何會修改系統的指令，需要修改時先列出指令讓我確認。</pre>
+</li><li class="card cat-coding" data-cat="coding" data-tools="claude-code aws" data-text="讓 coding agent 幫你啟動 aws 註冊，直接開始部署 想部署專案、卻卡在雲端帳號設定的新手 claude code aws 寫程式 aws 開發者推廣的文章介紹 2026 年 11 月推出的「agentic account creation」：coding agent 可以替你啟動 aws 註冊，cli 回傳臨時憑證後 agent 就能開始工作。作者特別提醒，這個流程建立的帳號類型和你想像中的一般 aws 帳號不同，要先看清楚官方說明。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>寫程式</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../coding-agent-creates-aws-account/">讓 coding agent 幫你啟動 AWS 註冊，直接開始部署</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想部署專案、卻卡在雲端帳號設定的新手</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i></i>AWS</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-coding-agent-creates-aws-account" aria-label="複製「讓 coding agent 幫你啟動 AWS 註冊，直接開始部署」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-coding-agent-creates-aws-account" hidden>我想把這個專案部署到 AWS，但還沒有帳號。請先說明 AWS 的 agentic account creation 會建立什麼樣的帳號、有哪些限制，附上官方文件連結。我確認後再開始，任何需要付款資訊的步驟都停下來讓我自己做。</pre>
+</li></ul></section>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><nav class="toc" aria-label="本頁目錄"><p class="toc-h">本頁目錄</p><ol><li><a href="#summary">原文在說什麼</a></li><li><a href="#steps">怎麼做</a></li><li><a href="#prompt-h">可複製的提示詞</a></li><li><a href="#source">原始出處</a></li><li><a href="#related">同分類的其他用法</a></li></ol></nav><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
 <script src="../../site.js" defer></script>
 </body></html>

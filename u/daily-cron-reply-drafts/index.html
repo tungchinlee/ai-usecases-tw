@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>每天定時讓 Claude 處理 email 和 LinkedIn 訊息｜AI 用法大全</title>
 <meta name="description" content="每天定時讓 Claude 處理 email 和 LinkedIn 訊息。適合每天要回很多信和訊息的人。附步驟、可複製提示詞和原始出處（Hacker News）。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/u/daily-cron-reply-drafts/">
@@ -12,39 +13,88 @@
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "每天定時讓 Claude 處理 email 和 LinkedIn 訊息", "description": "一位 Hacker News 使用者在列出自己的設定時提到，他用每日排程任務處理 email、LinkedIn 等訊息的回覆，並用 Claude 桌面版做影片和音樂剪輯。留言沒有說明細節；以下做法是本站建議的較保守版本（只產草稿）。", "inLanguage": "zh-Hant", "datePublished": "2026-12-21", "isBasedOn": "https://news.ycombinator.com/item?id=50375609", "tool": [{"@type": "HowToTool", "name": "Claude"}], "step": [{"@type": "HowToStep", "position": 1, "text": "設定每天固定時間執行的任務，讀取新信件和訊息。"}, {"@type": "HowToStep", "position": 2, "text": "讓 AI 分類：需要回、只要看、可以忽略。"}, {"@type": "HowToStep", "position": 3, "text": "需要回的先產生草稿，不要自動寄出。"}, {"@type": "HowToStep", "position": 4, "text": "你每天花 10 分鐘看草稿、修改、寄出。"}]}</script>
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › <a href="../../c/agents/">自動化 agent</a></p>
-<article class="case-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/" aria-current="page">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../../c/agents/">自動化 agent</a></nav>
+<article class="article cat-agents">
+<header class="art-head"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span>
 <h1>每天定時讓 Claude 處理 email 和 LinkedIn 訊息</h1>
-<dl class="facts"><dt>適合誰</dt><dd>每天要回很多信和訊息的人</dd><dt>用到的工具</dt><dd><a href="../../t/claude/">Claude</a></dd><dt>分類</dt><dd><a href="../../c/agents/">自動化 agent</a></dd></dl>
-<h2>原文在說什麼</h2>
-<p>一位 Hacker News 使用者在列出自己的設定時提到，他用每日排程任務處理 email、LinkedIn 等訊息的回覆，並用 Claude 桌面版做影片和音樂剪輯。留言沒有說明細節；以下做法是本站建議的較保守版本（只產草稿）。</p>
-<h2>怎麼做（本站整理）</h2>
-<ol class="steps"><li>設定每天固定時間執行的任務，讀取新信件和訊息。</li><li>讓 AI 分類：需要回、只要看、可以忽略。</li><li>需要回的先產生草稿，不要自動寄出。</li><li>你每天花 10 分鐘看草稿、修改、寄出。</li></ol>
-<h2>可複製的提示詞</h2>
+<dl class="facts"><div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>適合誰</dt><dd>每天要回很多信和訊息的人</dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>上手時間</dt><dd>5 分鐘上手<small>（本站估計）</small></dd></div>
+<div><dt><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>用到的工具</dt><dd class="tools"><a class="tool" href="../../t/claude/"><i style="background:#d97757"></i>Claude</a></dd></div></dl></header>
+<section aria-labelledby="summary"><h2 id="summary">原文在說什麼</h2><p class="lead">一位 Hacker News 使用者在列出自己的設定時提到，他用每日排程任務處理 email、LinkedIn 等訊息的回覆，並用 Claude 桌面版做影片和音樂剪輯。留言沒有說明細節；以下做法是本站建議的較保守版本（只產草稿）。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">怎麼做<small>本站整理</small></h2><ol class="steps"><li><span class="n" aria-hidden="true">1</span><p>設定每天固定時間執行的任務，讀取新信件和訊息。</p></li><li><span class="n" aria-hidden="true">2</span><p>讓 AI 分類：需要回、只要看、可以忽略。</p></li><li><span class="n" aria-hidden="true">3</span><p>需要回的先產生草稿，不要自動寄出。</p></li><li><span class="n" aria-hidden="true">4</span><p>你每天花 10 分鐘看草稿、修改、寄出。</p></li></ol></section>
+<section aria-labelledby="prompt-h"><h2 id="prompt-h">可複製的提示詞</h2>
 <p class="note">以下是本站依這個用法撰寫的範例提示詞，不是原文內容。［ ］內請換成你的資料。</p>
-<div class="prompt"><pre id="prompt">讀取過去 24 小時的新信件和訊息。分成三類：需要我回覆、只需要知道、可忽略。需要回覆的，每則起草 3 句以內的回覆存成草稿，不要寄出。最後給我一份 10 行以內的摘要。</pre><button class="copy" type="button" data-copy="prompt">複製提示詞</button></div>
-<h2>原始出處</h2>
-<div class="source"><p><a class="src" href="https://news.ycombinator.com/item?id=50375609" rel="noopener" target="_blank">Ask HN: What&#x27;s your current AI agentic setup?（留言）</a></p>
-<p class="meta">作者：chilicuil · 來源：Hacker News · 發表日期：2026-11-05</p>
-<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></div>
+<div class="prompt"><div class="prompt-bar"><span>範例提示詞</span><button class="copy" type="button" data-copy="prompt"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div><pre id="prompt">讀取過去 24 小時的新信件和訊息。分成三類：需要我回覆、只需要知道、可忽略。需要回覆的，每則起草 3 句以內的回覆存成草稿，不要寄出。最後給我一份 10 行以內的摘要。</pre></div></section>
+<section aria-labelledby="source"><h2 id="source">原始出處</h2>
+<div class="source-card"><span class="src-badge" aria-hidden="true">H</span><div>
+<p class="src-site">Hacker News · 2026-11-05</p>
+<p><a class="src" href="https://news.ycombinator.com/item?id=50375609" rel="noopener" target="_blank">Ask HN: What&#x27;s your current AI agentic setup?（留言）<svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+<p class="src-meta">作者：chilicuil</p></div></div>
+<p class="note">本頁是本站以繁體中文重新整理的摘要與做法，不是原文翻譯。產品功能、方案與價格可能已變動，請以原文和官方說明為準。</p></section>
 </article>
-<h2>同分類的其他用法</h2>
-<ul class="cases"><li class="case" data-text="長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰 讓 agent 跑長任務、擔心本機金鑰外洩的人 claude code 自動化 agent"><a href="../claude-code-cloud-long-sessions/"><span class="tag">自動化 agent</span><strong>長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰</strong><span class="meta">Claude Code · claude.dev 2026-12-16</span></a></li><li class="case" data-text="用講的讓 chatgpt skydive 直接操作你的電腦完成多步驟工作 有重複性電腦操作、想讓 ai 代勞的人 chatgpt 自動化 agent"><a href="../skydive-computer-use-desktop/"><span class="tag">自動化 agent</span><strong>用講的讓 ChatGPT Skydive 直接操作你的電腦完成多步驟工作</strong><span class="meta">ChatGPT · openai.com 2026-12-14</span></a></li><li class="case" data-text="從一個 claude code 對話，長成晚上自動開工的 agent 團隊 想讓 ai 在你睡覺時持續開發的個人開發者 claude code、slack、tmux 自動化 agent"><a href="../overnight-agent-team-game-dev/"><span class="tag">自動化 agent</span><strong>從一個 Claude Code 對話，長成晚上自動開工的 agent 團隊</strong><span class="meta">Claude Code、Slack、tmux · rjcorwin.github.io 2026-11-30</span></a></li><li class="case" data-text="google workspace mcp 正式開放：用 apps script 讓 ai 操作雲端硬碟和試算表 每天用 gmail、雲端硬碟、試算表，想讓 ai 幫忙操作的人 gemini、google apps script、google workspace mcp 自動化 agent"><a href="../google-workspace-mcp-apps-script/"><span class="tag">自動化 agent</span><strong>Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表</strong><span class="meta">Gemini、Google Apps Script、Google Workspace MCP · DEV Community 2026-11-27</span></a></li><li class="case" data-text="用 telegram 遠端指揮 claude code，再加一組排程定時盯著 想在手機上管 ai 工作的進階使用者 claude code、telegram 自動化 agent"><a href="../telegram-claude-code-with-crons/"><span class="tag">自動化 agent</span><strong>用 Telegram 遠端指揮 Claude Code，再加一組排程定時盯著</strong><span class="meta">Claude Code、Telegram · Hacker News 2026-11-05</span></a></li><li class="case" data-text="一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知 常要手動抄課表、賽程、活動時間的人 claude code 自動化 agent"><a href="../one-off-automation-calendar-sync/"><span class="tag">自動化 agent</span><strong>一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知</strong><span class="meta">Claude Code · Hacker News 2026-11-05</span></a></li></ul>
+<section class="related" aria-labelledby="related"><h2 id="related">同分類的其他用法</h2>
+<ul class="grid"><li class="card cat-agents" data-cat="agents" data-tools="claude-code" data-text="長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰 讓 agent 跑長任務、擔心本機金鑰外洩的人 claude code 自動化 agent 官方〈rethinking claude code best practices〉建議用 claude --cloud 在雲端跑長 session：在乾淨的 repo 副本上執行、不帶你的 ssh 金鑰和 .env，闔上筆電也會繼續跑；並把雲端環境的網路限制在需要的網域，真正的金鑰用最小範圍的 secret 提供。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../claude-code-cloud-long-sessions/">長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>讓 agent 跑長任務、擔心本機金鑰外洩的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span></div>
+<div class="card-foot"><span class="src-chip">claude.dev</span>
+<button class="quick-copy" type="button" data-copy="p-claude-code-cloud-long-sessions" aria-label="複製「長時間任務改在雲端 session 跑：闔上筆電不中斷，也不帶走你的金鑰」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-claude-code-cloud-long-sessions" hidden>這個任務會跑很久。請在雲端 session 執行：［任務描述］。遇到需要我決定的事（改 API、刪資料、加套件）就停下來問我，其他照計畫進行。每完成一個階段，用 3 行回報進度。</pre>
+</li><li class="card cat-agents" data-cat="agents" data-tools="chatgpt" data-text="用講的讓 chatgpt skydive 直接操作你的電腦完成多步驟工作 有重複性電腦操作、想讓 ai 代勞的人 chatgpt 自動化 agent openai 的 skydive 能看螢幕、點擊、打字、在 app 間切換，把語音或文字要求變成實際操作，你可以看著它做並隨時改變方向。openai 說它比 chatgpt 原本的電腦操作功能快 10 倍以上。macos 版先開放給部分地區的 pro 和 business premium，windows 版 12/18 推出。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 分鐘上手</span></div>
+<h3><a class="stretch" href="../skydive-computer-use-desktop/">用講的讓 ChatGPT Skydive 直接操作你的電腦完成多步驟工作</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>有重複性電腦操作、想讓 AI 代勞的人</p>
+<div class="tools"><span class="tool"><i style="background:#10a37f"></i>ChatGPT</span></div>
+<div class="card-foot"><span class="src-chip">openai.com</span>
+<button class="quick-copy" type="button" data-copy="p-skydive-computer-use-desktop" aria-label="複製「用講的讓 ChatGPT Skydive 直接操作你的電腦完成多步驟工作」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-skydive-computer-use-desktop" hidden>幫我整理「下載」資料夾：把 PDF 移到「文件」、圖片移到「圖片」、超過 90 天的安裝檔移到「待刪除」資料夾（不要真的刪除）。只能操作這幾個資料夾。開始前先告訴我你會移動哪些檔案。</pre>
+</li><li class="card cat-agents" data-cat="agents" data-tools="claude-code slack tmux" data-text="從一個 claude code 對話，長成晚上自動開工的 agent 團隊 想讓 ai 在你睡覺時持續開發的個人開發者 claude code slack tmux 自動化 agent 作者記錄他做遊戲的演進：從一晚一個功能，到讓 claude 在迴圈裡自我審查直到另一個 session 確認完成；再讓協調者把大型規格拆給平行的功能 agent，agent 之間互相試玩審查。後來把 agent 搬到閒置的 mac mini 的 vm 裡、接上聊天伺服器讓他用手機回答問題，加入舊筆電後約有 10～11 個 worker、一晚 7～8 個改動，最後改接 slack，並用語音 agent 在散步時做規劃。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../overnight-agent-team-game-dev/">從一個 Claude Code 對話，長成晚上自動開工的 agent 團隊</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想讓 AI 在你睡覺時持續開發的個人開發者</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i></i>Slack</span><span class="tool"><i></i>tmux</span></div>
+<div class="card-foot"><span class="src-chip">rjcorwin.github.io</span>
+<button class="quick-copy" type="button" data-copy="p-overnight-agent-team-game-dev" aria-label="複製「從一個 Claude Code 對話，長成晚上自動開工的 agent 團隊」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-overnight-agent-team-game-dev" hidden>你是協調者。讀 SPEC.md，把它拆成可以平行開發、不會改到同一批檔案的任務，每個任務寫出：目標、會動到的檔案、完成條件、驗收方式。先給我任務清單，確認後再分派。</pre>
+</li><li class="card cat-agents" data-cat="agents" data-tools="gemini google-apps-script google-workspace-mcp" data-text="google workspace mcp 正式開放：用 apps script 讓 ai 操作雲端硬碟和試算表 每天用 gmail、雲端硬碟、試算表，想讓 ai 幫忙操作的人 gemini google apps script google workspace mcp 自動化 agent 作者說明 google workspace mcp 伺服器在 2026-11-24 正式開放（含個人 gmail 帳號），涵蓋 gmail、雲端硬碟、文件、試算表、簡報、日曆、chat、tasks。他的教學用 apps script 一步步設定，範例包括列出雲端硬碟最新 5 個檔案，以及建立試算表、計算 googlefinance、讀取 a1 再清除；他說不用是工程師也能複製貼上照做。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../google-workspace-mcp-apps-script/">Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>每天用 Gmail、雲端硬碟、試算表，想讓 AI 幫忙操作的人</p>
+<div class="tools"><span class="tool"><i style="background:#4285f4"></i>Gemini</span><span class="tool"><i></i>Google Apps Script</span><span class="tool"><i></i>Google Workspace MCP</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-google-workspace-mcp-apps-script" aria-label="複製「Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-google-workspace-mcp-apps-script" hidden>列出我雲端硬碟最近修改的 5 個檔案（檔名、修改時間、擁有者）。只讀取，不要修改、移動或分享任何檔案。</pre>
+</li><li class="card cat-agents" data-cat="agents" data-tools="claude-code telegram" data-text="用 telegram 遠端指揮 claude code，再加一組排程定時盯著 想在手機上管 ai 工作的進階使用者 claude code telegram 自動化 agent 一位 hacker news 使用者描述自己的自建系統：主要透過 telegram 驅動 claude code，有一份放在版本控制裡的「大腦」檔案、一組可調整的排程（watch）結構，以及由協調者分派、在容器裡執行的任務。他說這仍在進行中。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../telegram-claude-code-with-crons/">用 Telegram 遠端指揮 Claude Code，再加一組排程定時盯著</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想在手機上管 AI 工作的進階使用者</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span><span class="tool"><i></i>Telegram</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-telegram-claude-code-with-crons" aria-label="複製「用 Telegram 遠端指揮 Claude Code，再加一組排程定時盯著」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-telegram-claude-code-with-crons" hidden>讀 brain.md。這是一個排程任務，每 2 小時執行：檢查［服務網址］是否正常、［資料夾］有沒有新檔案。正常就不要發訊息；有異常時只傳一則訊息：發生什麼事、發生時間、你建議的下一步。不要自動修正任何東西。</pre>
+</li><li class="card cat-agents" data-cat="agents" data-tools="claude-code" data-text="一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知 常要手動抄課表、賽程、活動時間的人 claude code 自動化 agent 一位 hacker news 使用者說他主要用 claude code 做軟體、做研究和規劃，以及一次性的自動化，例如把爬下來的資料同步到行事曆、寄 email 警示。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../one-off-automation-calendar-sync/">一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>常要手動抄課表、賽程、活動時間的人</p>
+<div class="tools"><span class="tool"><i style="background:#d97757"></i>Claude Code</span></div>
+<div class="card-foot"><span class="src-chip">news.ycombinator.com</span>
+<button class="quick-copy" type="button" data-copy="p-one-off-automation-calendar-sync" aria-label="複製「一次性小自動化：把網頁上的活動資訊同步進行事曆，有變動寄 email 通知」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-one-off-automation-calendar-sync" hidden>寫一個 Python 腳本：讀取［網址］的［課表／賽程］表格，把每一列轉成行事曆事件（標題、開始、結束、地點），輸出成 events.ics。時區用 Asia/Taipei。再寫一個比對功能：跟上次的結果比較，有新增或時間改變就印出差異。先告訴我你會怎麼解析這個頁面。</pre>
+</li></ul></section>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><nav class="toc" aria-label="本頁目錄"><p class="toc-h">本頁目錄</p><ol><li><a href="#summary">原文在說什麼</a></li><li><a href="#steps">怎麼做</a></li><li><a href="#prompt-h">可複製的提示詞</a></li><li><a href="#source">原始出處</a></li><li><a href="#related">同分類的其他用法</a></li></ol></nav><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
 <script src="../../site.js" defer></script>
 </body></html>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Google Apps Script 用法：2 個實際案例｜AI 用法大全</title>
 <meta name="description" content="別人怎麼用 Google Apps Script：2 個實際案例，附繁體中文步驟、可複製提示詞和原始出處。">
 <link rel="canonical" href="https://tungchinlee.github.io/ai-usecases-tw/t/google-apps-script/">
@@ -12,25 +13,39 @@
 <link rel="stylesheet" href="../../style.css">
 
 </head><body>
-<header class="top"><a class="brand" href="../../">AI 用法大全</a><nav><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></header>
-
-<div class="wrap">
-<main>
-<p class="crumb"><a href="../../">首頁</a> › Google Apps Script 用法</p>
-<h1>Google Apps Script 用法</h1>
-<p>收錄 2 個用到 Google Apps Script 的實際案例。</p>
-<ul class="cases"><li class="case" data-text="google workspace mcp 正式開放：用 apps script 讓 ai 操作雲端硬碟和試算表 每天用 gmail、雲端硬碟、試算表，想讓 ai 幫忙操作的人 gemini、google apps script、google workspace mcp 自動化 agent"><a href="../../u/google-workspace-mcp-apps-script/"><span class="tag">自動化 agent</span><strong>Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表</strong><span class="meta">Gemini、Google Apps Script、Google Workspace MCP · DEV Community 2026-11-27</span></a></li><li class="case" data-text="用 gemini 在 google 文件裡以「建議模式」批改，不直接改你的稿 想進步寫作能力、而不只是讓 ai 改好的人 gemini、google docs、google apps script 學習"><a href="../../u/documentor-gemini-google-docs-suggestions/"><span class="tag">學習</span><strong>用 Gemini 在 Google 文件裡以「建議模式」批改，不直接改你的稿</strong><span class="meta">Gemini、Google Docs、Google Apps Script · DEV Community 2026-10-23</span></a></li></ul>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="top-in"><a class="brand" href="../../"><span class="logo" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>AI 用法大全</a>
+<nav class="topnav" aria-label="主選單"><a href="../../c/productivity/">工作效率</a><a href="../../c/coding/">寫程式</a><a href="../../c/marketing/">行銷</a><a href="../../c/learning/">學習</a><a href="../../c/life/">生活</a><a href="../../c/business/">創業副業</a><a href="../../c/agents/">自動化 agent</a></nav></div></header>
+<div class="page">
+<main id="main">
+<nav class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span aria-hidden="true">/</span><span>Google Apps Script 用法</span></nav>
+<header class="list-head"><div><h1>Google Apps Script 用法</h1><p>收錄 2 個用到 Google Apps Script 的實際案例。</p><p class="count-line"><strong>2</strong> 個用法</p></div></header>
+<ul class="grid"><li class="card cat-agents" data-cat="agents" data-tools="gemini google-apps-script google-workspace-mcp" data-text="google workspace mcp 正式開放：用 apps script 讓 ai 操作雲端硬碟和試算表 每天用 gmail、雲端硬碟、試算表，想讓 ai 幫忙操作的人 gemini google apps script google workspace mcp 自動化 agent 作者說明 google workspace mcp 伺服器在 2026-11-24 正式開放（含個人 gmail 帳號），涵蓋 gmail、雲端硬碟、文件、試算表、簡報、日曆、chat、tasks。他的教學用 apps script 一步步設定，範例包括列出雲端硬碟最新 5 個檔案，以及建立試算表、計算 googlefinance、讀取 a1 再清除；他說不用是工程師也能複製貼上照做。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg>自動化 agent</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../../u/google-workspace-mcp-apps-script/">Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>每天用 Gmail、雲端硬碟、試算表，想讓 AI 幫忙操作的人</p>
+<div class="tools"><span class="tool"><i style="background:#4285f4"></i>Gemini</span><span class="tool"><i></i>Google Apps Script</span><span class="tool"><i></i>Google Workspace MCP</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-google-workspace-mcp-apps-script" aria-label="複製「Google Workspace MCP 正式開放：用 Apps Script 讓 AI 操作雲端硬碟和試算表」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-google-workspace-mcp-apps-script" hidden>列出我雲端硬碟最近修改的 5 個檔案（檔名、修改時間、擁有者）。只讀取，不要修改、移動或分享任何檔案。</pre>
+</li><li class="card cat-learning" data-cat="learning" data-tools="gemini google-docs google-apps-script" data-text="用 gemini 在 google 文件裡以「建議模式」批改，不直接改你的稿 想進步寫作能力、而不只是讓 ai 改好的人 gemini google docs google apps script 學習 作者指出直接複製 ai 改寫的文字，雖然修好了草稿，卻學不到東西。他做了開源 google 文件外掛 documentor ai（apps script＋docs api＋gemini api），利用 google 新開放的建議與註解 api，以建議模式和註解呈現修改，不直接覆寫原稿，讓你逐條接受或拒絕。">
+<div class="card-top"><span class="cat-tag"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg>學習</span><span class="level" title="上手時間為本站估計"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>需技術背景</span></div>
+<h3><a class="stretch" href="../../u/documentor-gemini-google-docs-suggestions/">用 Gemini 在 Google 文件裡以「建議模式」批改，不直接改你的稿</a></h3>
+<p class="who"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>想進步寫作能力、而不只是讓 AI 改好的人</p>
+<div class="tools"><span class="tool"><i style="background:#4285f4"></i>Gemini</span><span class="tool"><i></i>Google Docs</span><span class="tool"><i></i>Google Apps Script</span></div>
+<div class="card-foot"><span class="src-chip">dev.to</span>
+<button class="quick-copy" type="button" data-copy="p-documentor-gemini-google-docs-suggestions" aria-label="複製「用 Gemini 在 Google 文件裡以「建議模式」批改，不直接改你的稿」的提示詞"><svg class="ic sm" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>複製提示詞</span></button></div>
+<pre class="sr-prompt" id="p-documentor-gemini-google-docs-suggestions" hidden>（沒有外掛時也能用）請批改我的文章，但不要給我改好的全文。用表格列出：原句、建議改法、為什麼這樣改（文法／用詞／邏輯／語氣）。最後總結我最常犯的 3 種問題。
+［貼上文章］</pre>
+</li></ul>
 <!-- NEWSLETTER PLACEHOLDER: intentionally empty, see newsletter() in scripts/build.py -->
 </main>
-<aside class="side">
-<section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p></section>
-<section class="side-cats"><h2>分類</h2><ul><li><a href="../../c/productivity/">工作效率<span>13</span></a></li><li><a href="../../c/coding/">寫程式<span>18</span></a></li><li><a href="../../c/marketing/">行銷<span>9</span></a></li><li><a href="../../c/learning/">學習<span>10</span></a></li><li><a href="../../c/life/">生活<span>12</span></a></li><li><a href="../../c/business/">創業副業<span>7</span></a></li><li><a href="../../c/agents/">自動化 agent<span>7</span></a></li></ul></section>
-</aside>
+<aside class="rail"><section class="ad" aria-label="廣告版位"><p class="ad-label">廣告版位</p><p class="ad-text">贊助版位招募中</p><p class="ad-sub">你的 AI 工具或課程可以出現在這裡</p></section><nav class="side-cats" aria-label="分類"><h2>分類</h2><ul><li><a class="cat-productivity" href="../../c/productivity/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg><span>工作效率</span><em>13</em></a></li><li><a class="cat-coding" href="../../c/coding/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><span>寫程式</span><em>18</em></a></li><li><a class="cat-marketing" href="../../c/marketing/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M3 10.5v3a1 1 0 0 0 1 1h2l5 4v-13l-5 4H4a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/></svg><span>行銷</span><em>9</em></a></li><li><a class="cat-learning" href="../../c/learning/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5M9 8h7"/></svg><span>學習</span><em>10</em></a></li><li><a class="cat-life" href="../../c/life/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m3 11 9-7 9 7"/><path d="M5 9.5V20h14V9.5M10 20v-5.5h4V20"/></svg><span>生活</span><em>12</em></a></li><li><a class="cat-business" href="../../c/business/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 9 5.5 4h13L20 9M4 9h16v1.5a2.7 2.7 0 0 1-5.3.8 2.8 2.8 0 0 1-5.4 0A2.7 2.7 0 0 1 4 10.5V9Z"/><path d="M5 12.5V20h14v-7.5M10 20v-4h4v4"/></svg><span>創業副業</span><em>7</em></a></li><li><a class="cat-agents" href="../../c/agents/"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4.5V8M9.5 13v.5M14.5 13v.5M9.5 16.2h5"/></svg><span>自動化 agent</span><em>7</em></a></li></ul></nav></aside>
 </div>
-<footer class="foot">
-<p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p>
-<p>我們的其他網站：<a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a> · <a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></p>
-<p><a href="../../about/">關於本站與內容原則</a> · <a href="../../sitemap.xml">Sitemap</a> · <a href="../../feed.xml">RSS</a></p>
-</footer>
-
+<footer class="foot"><div class="foot-in">
+<div><p class="foot-brand">AI 用法大全</p><p class="ai-note">內容由 AI 協助整理，附原始出處。每個案例都由本站以繁體中文重新整理改寫，細節以原文為準；提示詞為本站撰寫的範例。</p></div>
+<div><p class="foot-h">我們的其他網站</p><ul><li><a href="https://tungchinlee.github.io/coloring-pages/" rel="noopener">免費著色畫 Coloring Pages</a></li><li><a href="https://tungchinlee.github.io/true-size/" rel="noopener">True Size 地圖比大小</a></li></ul></div>
+<div><p class="foot-h">本站</p><ul><li><a href="../../about/">關於本站與內容原則</a></li><li><a href="../../sitemap.xml">Sitemap</a></li><li><a href="../../feed.xml">RSS</a></li></ul></div>
+</div></footer>
+<script src="../../site.js" defer></script>
 </body></html>
