@@ -21,7 +21,8 @@
 
   var q = document.getElementById('q'), list = document.getElementById('list');
   if (list && q) {
-    var items = Array.prototype.slice.call(list.children);
+    var items = Array.prototype.slice.call(list.querySelectorAll('li[data-text]'));
+    var sponsor = list.querySelector('li[data-sponsor]');
     var count = document.getElementById('count'), empty = document.getElementById('empty'), reset = document.getElementById('reset');
     var state = { cat: null, tool: null };
     var total = items.length;
@@ -37,6 +38,7 @@
       count.innerHTML = filtered ? '顯示 <strong>' + shown + '</strong> / ' + total + ' 個用法' : '<strong>' + total + '</strong> 個用法';
       empty.hidden = shown !== 0;
       reset.hidden = !filtered;
+      if (sponsor) sponsor.hidden = !!filtered;
     }
     function bindChips(attr, key) {
       var chips = Array.prototype.slice.call(document.querySelectorAll('[' + attr + ']'));

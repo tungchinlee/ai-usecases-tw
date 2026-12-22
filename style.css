@@ -140,6 +140,19 @@ a.tool:hover{border-color:var(--brand);color:var(--brand)}
 .ad-label{margin:0;font-size:.74rem;letter-spacing:.12em;color:var(--muted)}
 .ad-text{margin:var(--s1) 0 0;font-weight:800;font-size:1.02rem}
 .ad-sub{margin:var(--s1) 0 0;font-size:.82rem;color:var(--muted)}
+.ad-cta{display:inline-block;margin-top:var(--s2);font-size:.84rem;font-weight:700;color:var(--brand)}
+.ad-link{display:flex;flex-direction:column;align-items:center;gap:var(--s1);margin-top:var(--s2);color:var(--ink);text-decoration:none}
+.ad-link img{width:120px;height:40px;object-fit:contain}
+.ad-link strong{font-size:1rem}.ad-link span{font-size:.86rem;color:var(--muted);line-height:1.6}
+.ad-link:hover strong{color:var(--brand);text-decoration:underline}
+.ad-live{border-style:solid}
+.ad-card{--c:var(--line-strong);justify-content:center;text-align:center;border-style:dashed}
+.ad-card:hover{transform:none}
+.prose table{border-collapse:collapse;width:100%;margin:var(--s3) 0}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:var(--s2) var(--s3);text-align:left;vertical-align:top;font-size:.95rem}
+.price{font-size:1.2rem}
+.buy{display:inline-block;padding:10px 20px;border-radius:10px;background:var(--brand);color:var(--brand-ink);font-weight:800;text-decoration:none}
+.buy:hover{filter:brightness(1.08)}
 .side-cats{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s3) var(--s3)}
 .side-cats h2{font-size:.82rem;color:var(--muted);margin:0 var(--s2) var(--s1);letter-spacing:.08em}
 .side-cats ul{list-style:none;margin:0;padding:0}
