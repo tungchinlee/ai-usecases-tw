@@ -8,10 +8,10 @@
 
 - [工作效率](https://tungchinlee.github.io/ai-usecases-tw/c/productivity/): 13 個用法
 - [寫程式](https://tungchinlee.github.io/ai-usecases-tw/c/coding/): 18 個用法
-- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 9 個用法
+- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 10 個用法
 - [學習](https://tungchinlee.github.io/ai-usecases-tw/c/learning/): 10 個用法
-- [生活](https://tungchinlee.github.io/ai-usecases-tw/c/life/): 12 個用法
-- [創業副業](https://tungchinlee.github.io/ai-usecases-tw/c/business/): 7 個用法
+- [生活](https://tungchinlee.github.io/ai-usecases-tw/c/life/): 13 個用法
+- [創業副業](https://tungchinlee.github.io/ai-usecases-tw/c/business/): 8 個用法
 - [自動化 agent](https://tungchinlee.github.io/ai-usecases-tw/c/agents/): 7 個用法
 
 ## 工作效率
@@ -50,6 +50,7 @@
 - [AI 額度用完時，帶著完整脈絡把任務交給另一個 AI](https://tungchinlee.github.io/ai-usecases-tw/u/switch-ai-when-usage-limit-hits/): 出處 https://dev.to/wst2002rk/how-i-switch-between-ai-coding-tools-mid-task-without-losing-context-codex-claude-code-gemini-37kf
 
 ## 行銷
+- [讓 Claude 操作 Blender，做出 20 秒的 3D 科普短影音](https://tungchinlee.github.io/ai-usecases-tw/u/claude-blender-mcp-3d-short/): 出處 https://dev.to/vivek_shetye/i-turned-claude-into-a-3d-animation-studio-using-blender-mcp-442i
 - [業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-pipeline-review-dashboard/): 出處 https://claude.com/resources/articles/salesforce-in-claude
 - [業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-meeting-followup-drafts/): 出處 https://claude.com/resources/articles/salesforce-in-claude
 - [產品一改版就要重錄 demo？用一句話讓 AI 自動重錄](https://tungchinlee.github.io/ai-usecases-tw/u/tabretake-rerecord-product-demo/): 出處 https://news.ycombinator.com/item?id=50890206
@@ -73,6 +74,7 @@
 - [唱歌老是走音？請 Claude Code 寫程式聽你唱、標出哪裡不準](https://tungchinlee.github.io/ai-usecases-tw/u/onkey-singing-pitch-trainer/): 出處 https://news.ycombinator.com/item?id=50195488
 
 ## 生活
+- [不會 CAD，用 Claude 3D Builds 設計可以自己做的書架或玩具](https://tungchinlee.github.io/ai-usecases-tw/u/claude-3d-builds-household-item/): 出處 https://claude.com/resources/articles/claude-3d-builds
 - [開手機鏡頭讓 ChatGPT 看著你修洗碗機、換輪胎](https://tungchinlee.github.io/ai-usecases-tw/u/chatgpt-live-video-home-repair/): 出處 https://openai.com/index/introducing-gpt-live-1-2/
 - [出國溝通：讓 Claude 在一支手機上當兩個人的即時口譯](https://tungchinlee.github.io/ai-usecases-tw/u/claude-live-translation-two-people/): 出處 https://claude.com/resources/articles/talk-instead-of-type
 - [把長輩留下的族譜資料，變成看得懂的祖先生活故事](https://tungchinlee.github.io/ai-usecases-tw/u/genealogy-records-to-life-stories/): 出處 https://news.ycombinator.com/item?id=50903455
@@ -87,6 +89,7 @@
 - [家裡有怪味找不到原因？先叫 AI 問你問題](https://tungchinlee.github.io/ai-usecases-tw/u/ask-me-questions-first-home-problem/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
 
 ## 創業副業
+- [小店用 AI 做官網：先給真實資料，再叫它列出哪些是自己編的](https://tungchinlee.github.io/ai-usecases-tw/u/small-shop-website-no-invented-facts/): 出處 https://dev.to/startupcafe/how-to-build-a-small-business-website-with-ai-and-what-to-check-before-you-publish-47e0
 - [超市用 AI 電話機器人接夜間來電和預購訂單](https://tungchinlee.github.io/ai-usecases-tw/u/supermarket-ai-phone-bot/): 出處 https://news.ycombinator.com/item?id=50911579
 - [獨立開發者用 AI 準備第三方資安稽核，3 週完成原本要 2～3 個月的工作](https://tungchinlee.github.io/ai-usecases-tw/u/indie-dev-security-audit-with-ai/): 出處 https://news.ycombinator.com/item?id=50903721
 - [顧問用 AI 直接「問」PDF 和試算表，先確認數字撐不撐得住論點](https://tungchinlee.github.io/ai-usecases-tw/u/consulting-talk-to-files/): 出處 https://news.ycombinator.com/item?id=50836237
