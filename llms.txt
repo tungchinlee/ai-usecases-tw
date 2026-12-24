@@ -8,8 +8,8 @@
 
 - [工作效率](https://tungchinlee.github.io/ai-usecases-tw/c/productivity/): 13 個用法
 - [寫程式](https://tungchinlee.github.io/ai-usecases-tw/c/coding/): 18 個用法
-- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 10 個用法
-- [學習](https://tungchinlee.github.io/ai-usecases-tw/c/learning/): 10 個用法
+- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 11 個用法
+- [學習](https://tungchinlee.github.io/ai-usecases-tw/c/learning/): 11 個用法
 - [生活](https://tungchinlee.github.io/ai-usecases-tw/c/life/): 13 個用法
 - [創業副業](https://tungchinlee.github.io/ai-usecases-tw/c/business/): 8 個用法
 - [自動化 agent](https://tungchinlee.github.io/ai-usecases-tw/c/agents/): 7 個用法
@@ -50,6 +50,7 @@
 - [AI 額度用完時，帶著完整脈絡把任務交給另一個 AI](https://tungchinlee.github.io/ai-usecases-tw/u/switch-ai-when-usage-limit-hits/): 出處 https://dev.to/wst2002rk/how-i-switch-between-ai-coding-tools-mid-task-without-losing-context-codex-claude-code-gemini-37kf
 
 ## 行銷
+- [貼上產品網址，讓 AI 做一支 7 秒的上市短片](https://tungchinlee.github.io/ai-usecases-tw/u/viral-hook-launch-video-from-url/): 出處 https://github.com/atharvamhaske/viral-hook-launch
 - [讓 Claude 操作 Blender，做出 20 秒的 3D 科普短影音](https://tungchinlee.github.io/ai-usecases-tw/u/claude-blender-mcp-3d-short/): 出處 https://dev.to/vivek_shetye/i-turned-claude-into-a-3d-animation-studio-using-blender-mcp-442i
 - [業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-pipeline-review-dashboard/): 出處 https://claude.com/resources/articles/salesforce-in-claude
 - [業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-meeting-followup-drafts/): 出處 https://claude.com/resources/articles/salesforce-in-claude
@@ -62,6 +63,7 @@
 - [讓品牌被 ChatGPT、Gemini 推薦：30 天 AI 搜尋優化檢查清單](https://tungchinlee.github.io/ai-usecases-tw/u/geo-get-recommended-by-ai-search/): 出處 https://dev.to/abhishekjaiswal_4896/seo-is-changing-how-to-get-your-brand-recommended-by-chatgpt-gemini-google-ai-311b
 
 ## 學習
+- [做實驗前先讓 AI 問你：什麼結果會讓你改變主意？](https://tungchinlee.github.io/ai-usecases-tw/u/research-skill-what-would-change-my-mind/): 出處 https://github.com/CaoGongce02/insight-research-skills
 - [80 歲、不會寫程式，在 iPad 上跟 Claude 對話做出一個網站](https://tungchinlee.github.io/ai-usecases-tw/u/wisdom-table-built-on-ipad/): 出處 https://news.ycombinator.com/item?id=50927560
 - [論文圖表要用 TikZ？請 AI 幫你產生程式碼](https://tungchinlee.github.io/ai-usecases-tw/u/tikz-figures-for-papers/): 出處 https://news.ycombinator.com/item?id=50903175
 - [用 ChatGPT Skydive 讓 AI 在你的螢幕上圈出下一步要點哪裡](https://tungchinlee.github.io/ai-usecases-tw/u/skydive-teach-me-software/): 出處 https://openai.com/index/meet-skydive/
