@@ -8,10 +8,10 @@
 
 - [工作效率](https://tungchinlee.github.io/ai-usecases-tw/c/productivity/): 13 個用法
 - [寫程式](https://tungchinlee.github.io/ai-usecases-tw/c/coding/): 18 個用法
-- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 11 個用法
+- [行銷](https://tungchinlee.github.io/ai-usecases-tw/c/marketing/): 13 個用法
 - [學習](https://tungchinlee.github.io/ai-usecases-tw/c/learning/): 11 個用法
 - [生活](https://tungchinlee.github.io/ai-usecases-tw/c/life/): 13 個用法
-- [創業副業](https://tungchinlee.github.io/ai-usecases-tw/c/business/): 8 個用法
+- [創業副業](https://tungchinlee.github.io/ai-usecases-tw/c/business/): 9 個用法
 - [自動化 agent](https://tungchinlee.github.io/ai-usecases-tw/c/agents/): 7 個用法
 
 ## 工作效率
@@ -51,6 +51,8 @@
 
 ## 行銷
 - [貼上產品網址，讓 AI 做一支 7 秒的上市短片](https://tungchinlee.github.io/ai-usecases-tw/u/viral-hook-launch-video-from-url/): 出處 https://github.com/atharvamhaske/viral-hook-launch
+- [對鏡頭講話的影片，交給 AI 加上動態字幕、音效和配樂](https://tungchinlee.github.io/ai-usecases-tw/u/talking-head-video-to-captioned-reel/): 出處 https://github.com/aminulzisan/kinetic-reel-editor
+- [讓 AI 盯 Google 和 Meta 廣告，但每次改動都要你點頭](https://tungchinlee.github.io/ai-usecases-tw/u/madison-ads-watch-human-approves/): 出處 https://github.com/zernio-dev/madison
 - [讓 Claude 操作 Blender，做出 20 秒的 3D 科普短影音](https://tungchinlee.github.io/ai-usecases-tw/u/claude-blender-mcp-3d-short/): 出處 https://dev.to/vivek_shetye/i-turned-claude-into-a-3d-animation-studio-using-blender-mcp-442i
 - [業務主管用 Claude 連 Salesforce，一句話看出哪些案子可能延遲](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-pipeline-review-dashboard/): 出處 https://claude.com/resources/articles/salesforce-in-claude
 - [業務會後把筆記交給 Claude，一次產出追蹤信和 CRM 更新草稿](https://tungchinlee.github.io/ai-usecases-tw/u/salesforce-meeting-followup-drafts/): 出處 https://claude.com/resources/articles/salesforce-in-claude
@@ -91,6 +93,7 @@
 - [家裡有怪味找不到原因？先叫 AI 問你問題](https://tungchinlee.github.io/ai-usecases-tw/u/ask-me-questions-first-home-problem/): 出處 https://dev.to/cseeman/ai-for-everything-besides-coding-4hen
 
 ## 創業副業
+- [App 漲價測試該不該上線？讓 AI 用每人淨收入幫你判斷](https://tungchinlee.github.io/ai-usecases-tw/u/paywall-price-test-ship-hold-rollback/): 出處 https://github.com/adaptyteam/paywall-expert
 - [小店用 AI 做官網：先給真實資料，再叫它列出哪些是自己編的](https://tungchinlee.github.io/ai-usecases-tw/u/small-shop-website-no-invented-facts/): 出處 https://dev.to/startupcafe/how-to-build-a-small-business-website-with-ai-and-what-to-check-before-you-publish-47e0
 - [超市用 AI 電話機器人接夜間來電和預購訂單](https://tungchinlee.github.io/ai-usecases-tw/u/supermarket-ai-phone-bot/): 出處 https://news.ycombinator.com/item?id=50911579
 - [獨立開發者用 AI 準備第三方資安稽核，3 週完成原本要 2～3 個月的工作](https://tungchinlee.github.io/ai-usecases-tw/u/indie-dev-security-audit-with-ai/): 出處 https://news.ycombinator.com/item?id=50903721
